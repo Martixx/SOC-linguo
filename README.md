@@ -1,8 +1,8 @@
 # SOC-linguo
 
-**🎮 [Entra a jugar a SOC-linguo](https://martixx.github.io/SOC-linguo/)**
+*Que el inglés no sea el incidente. Practica gramática e inglés natural con situaciones de SOC.*
 
-Que el inglés no sea el incidente. Practica gramática e inglés natural con situaciones de SOC.
+**🎮 [Entra a jugar a SOC-linguo](https://martixx.github.io/SOC-linguo/) 🎮**
 
 **SOC-linguo** es una aplicación web local y ampliable para practicar inglés aplicado a ciberseguridad, operaciones SOC y comunicación profesional con clientes.
 
