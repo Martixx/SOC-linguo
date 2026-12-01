@@ -1,0 +1,1408 @@
+{
+  "name": "34 · Meetings and customer communication · Natural English",
+  "description": "Natural English for security meetings and customer calls: opening, clarifying, presenting findings, handling concerns, recommendations, actions and follow-up.",
+  "version": 2,
+  "questions": [
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-001",
+      "topic": "Opening a meeting",
+      "question": "Choose the most natural opening: “Thanks everyone for joining. ___ by reviewing the current status.”",
+      "options": [
+        "Let’s start",
+        "We start us",
+        "Let us to start",
+        "We are starting with to"
+      ],
+      "correct": 0,
+      "explanation": "“Let’s start by” introduce una primera actividad de forma natural y colaborativa.",
+      "translation": "Gracias a todos por asistir. Empecemos revisando el estado actual."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-002",
+      "topic": "Opening a meeting",
+      "question": "Complete the sentence: “The purpose of today’s call is ___ the investigation findings.”",
+      "options": [
+        "for discussing about",
+        "to discuss",
+        "to talk us about",
+        "discussing over"
+      ],
+      "correct": 1,
+      "explanation": "El infinitivo después de “is” expresa claramente el objetivo de la reunión.",
+      "translation": "El objetivo de la llamada de hoy es analizar los hallazgos de la investigación."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-003",
+      "topic": "Opening a meeting",
+      "question": "Choose the natural phrasing: “Before we begin, does anyone have anything to ___ to the agenda?”",
+      "options": [
+        "include in",
+        "put more",
+        "add",
+        "complement up"
+      ],
+      "correct": 2,
+      "explanation": "“Add to the agenda” es la colocación habitual para incorporar un punto.",
+      "translation": "Antes de empezar, ¿alguien quiere añadir algo al orden del día?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-004",
+      "topic": "Opening a meeting",
+      "question": "Complete the opening: “I’ll give a brief overview and then ___ to the technical findings.”",
+      "options": [
+        "pass after",
+        "continue us",
+        "go nextly",
+        "move on"
+      ],
+      "correct": 3,
+      "explanation": "“Move on to” marca una transición clara al siguiente tema.",
+      "translation": "Daré un breve resumen y después pasaré a los hallazgos técnicos."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-005",
+      "topic": "Opening a meeting",
+      "question": "Choose the clearest wording: “We have 30 minutes, so I’ll try to keep us ___.”",
+      "options": [
+        "on track",
+        "in the track",
+        "following track",
+        "under the way"
+      ],
+      "correct": 0,
+      "explanation": "“Keep us on track” significa mantener la reunión centrada y dentro del plan.",
+      "translation": "Tenemos 30 minutos, así que intentaré que nos mantengamos centrados."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-006",
+      "topic": "Opening a meeting",
+      "question": "Complete the sentence: “Would you like to ___, or shall I?”",
+      "options": [
+        "kick off the things",
+        "kick things off",
+        "start the meeting up us",
+        "make the beginning"
+      ],
+      "correct": 1,
+      "explanation": "“Kick things off” es una expresión natural, algo informal pero profesional, para iniciar la conversación.",
+      "translation": "¿Quieres empezar tú o empiezo yo?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-007",
+      "topic": "Opening a meeting",
+      "question": "Choose the professional opening: “For those who have not met me, I’m Marta, and I’m ___ the incident response team.”",
+      "options": [
+        "part from",
+        "belonging in",
+        "part of",
+        "inside of"
+      ],
+      "correct": 2,
+      "explanation": "“Part of the team” es la construcción correcta para indicar pertenencia.",
+      "translation": "Para quienes no me conozcan, soy Marta y formo parte del equipo de respuesta a incidentes."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-008",
+      "topic": "Opening a meeting",
+      "question": "Complete the sentence: “I suggest we ___ the questions until the end of each section.”",
+      "options": [
+        "retain us",
+        "keep back from",
+        "wait with",
+        "hold"
+      ],
+      "correct": 3,
+      "explanation": "“Hold the questions” significa reservarlas temporalmente para otro momento.",
+      "translation": "Sugiero que dejemos las preguntas para el final de cada sección."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-009",
+      "topic": "Clarifying",
+      "question": "Choose the natural request: “Could you ___ what you mean by ‘affected’?”",
+      "options": [
+        "clarify",
+        "make clear me",
+        "explain about",
+        "clarify me"
+      ],
+      "correct": 0,
+      "explanation": "“Clarify what you mean” pide precisión sin usar un objeto personal incorrecto.",
+      "translation": "¿Podrías aclarar qué quieres decir con «afectado»?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-010",
+      "topic": "Clarifying",
+      "question": "Complete the sentence: “When you say the server was unavailable, do you mean it was completely ___?”",
+      "options": [
+        "off from line",
+        "offline",
+        "without connection state",
+        "downly"
+      ],
+      "correct": 1,
+      "explanation": "“Offline” es el adjetivo natural para un sistema sin conexión o no disponible.",
+      "translation": "Cuando dices que el servidor no estaba disponible, ¿quieres decir que estaba completamente desconectado?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-011",
+      "topic": "Clarifying",
+      "question": "Choose the most polite wording: “Sorry, could you ___ that last point?”",
+      "options": [
+        "repeat me",
+        "say again it",
+        "repeat",
+        "make repetition of"
+      ],
+      "correct": 2,
+      "explanation": "“Repeat that last point” es directo y cortés; “repeat me” cambiaría el significado.",
+      "translation": "Perdona, ¿podrías repetir ese último punto?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-012",
+      "topic": "Clarifying",
+      "question": "Complete the question: “Just to make sure I understand, are you saying ___ the account is still active?”",
+      "options": [
+        "what",
+        "if about",
+        "about that",
+        "that"
+      ],
+      "correct": 3,
+      "explanation": "“Are you saying that...” reformula una idea para confirmar la comprensión.",
+      "translation": "Solo para asegurarme de que lo entiendo, ¿estás diciendo que la cuenta sigue activa?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-013",
+      "topic": "Clarifying",
+      "question": "Choose the natural phrase: “Could you walk us ___ what happened after the alert?”",
+      "options": [
+        "through",
+        "across",
+        "along of",
+        "inside"
+      ],
+      "correct": 0,
+      "explanation": "“Walk someone through” significa explicar un proceso paso a paso.",
+      "translation": "¿Podrías explicarnos paso a paso qué ocurrió después de la alerta?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-014",
+      "topic": "Clarifying",
+      "question": "Complete the sentence: “Which environment are you ___ to?”",
+      "options": [
+        "referencing about",
+        "referring",
+        "making reference",
+        "refer"
+      ],
+      "correct": 1,
+      "explanation": "La construcción correcta es “refer to”; en continuo, “are you referring to”.",
+      "translation": "¿A qué entorno te refieres?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-015",
+      "topic": "Clarifying",
+      "question": "Choose the clearest question: “Do we know ___ the password was last changed?”",
+      "options": [
+        "when was",
+        "at what time was",
+        "when",
+        "that when"
+      ],
+      "correct": 2,
+      "explanation": "En una pregunta indirecta se mantiene el orden afirmativo: “when the password was...”.",
+      "translation": "¿Sabemos cuándo se cambió la contraseña por última vez?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-016",
+      "topic": "Clarifying",
+      "question": "Complete the sentence: “Could you be a little more ___ about the expected outcome?”",
+      "options": [
+        "concrete to",
+        "specified",
+        "particularized",
+        "specific"
+      ],
+      "correct": 3,
+      "explanation": "“Be more specific about” es la fórmula natural para pedir mayor precisión.",
+      "translation": "¿Podrías ser un poco más específico sobre el resultado esperado?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-017",
+      "topic": "Clarifying",
+      "question": "Choose the natural wording: “Are we talking about the production tenant or the test ___?”",
+      "options": [
+        "one",
+        "itself",
+        "tenant one",
+        "another of"
+      ],
+      "correct": 0,
+      "explanation": "“One” evita repetir el sustantivo “tenant” de forma natural.",
+      "translation": "¿Estamos hablando del tenant de producción o del de pruebas?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-018",
+      "topic": "Clarifying",
+      "question": "Complete the question: “What would you consider a successful ___ for this call?”",
+      "options": [
+        "exit",
+        "outcome",
+        "ending result",
+        "finalization"
+      ],
+      "correct": 1,
+      "explanation": "“Successful outcome” es la colocación habitual para el resultado deseado.",
+      "translation": "¿Qué considerarías un resultado satisfactorio para esta llamada?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-019",
+      "topic": "Managing turns",
+      "question": "Choose the polite interruption: “Sorry to ___, but there is one important detail we should confirm.”",
+      "options": [
+        "cut your speaking",
+        "intervene you",
+        "interrupt",
+        "make an interruption"
+      ],
+      "correct": 2,
+      "explanation": "“Sorry to interrupt” es una fórmula estándar para intervenir de forma respetuosa.",
+      "translation": "Perdona que interrumpa, pero hay un detalle importante que deberíamos confirmar."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-020",
+      "topic": "Managing turns",
+      "question": "Complete the sentence: “I’ll let you ___ your point, and then I’ll respond.”",
+      "options": [
+        "to finish",
+        "finishing",
+        "end up of",
+        "finish"
+      ],
+      "correct": 3,
+      "explanation": "Después de “let”, el verbo va en infinitivo sin “to”: “let you finish”.",
+      "translation": "Te dejaré terminar tu argumento y después responderé."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-021",
+      "topic": "Managing turns",
+      "question": "Choose the natural phrase: “Could we hear from the identity team ___?”",
+      "options": [
+        "next",
+        "in the next",
+        "as following",
+        "afterly"
+      ],
+      "correct": 0,
+      "explanation": "“Next” funciona como adverbio para indicar el siguiente turno.",
+      "translation": "¿Podríamos escuchar ahora al equipo de identidad?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-022",
+      "topic": "Managing turns",
+      "question": "Complete the sentence: “I think Carlos was trying to ___.”",
+      "options": [
+        "enter in the talk",
+        "come in",
+        "speak himself",
+        "intervene into"
+      ],
+      "correct": 1,
+      "explanation": "“Come in” se usa de forma natural para señalar que alguien quería intervenir.",
+      "translation": "Creo que Carlos estaba intentando intervenir."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-023",
+      "topic": "Managing turns",
+      "question": "Choose the professional wording: “Let’s take these points ___ so everyone has a chance to respond.”",
+      "options": [
+        "one by one time",
+        "by individual",
+        "one at a time",
+        "one in each"
+      ],
+      "correct": 2,
+      "explanation": "“One at a time” indica que se tratarán por separado.",
+      "translation": "Veamos estos puntos de uno en uno para que todos tengan oportunidad de responder."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-024",
+      "topic": "Managing turns",
+      "question": "Complete the sentence: “I’d like to bring Sofia ___ here because she reviewed the logs.”",
+      "options": [
+        "to",
+        "inside",
+        "up to",
+        "in"
+      ],
+      "correct": 3,
+      "explanation": "“Bring someone in” significa invitarle a participar en un punto concreto.",
+      "translation": "Me gustaría dar paso a Sofia porque revisó los registros."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-025",
+      "topic": "Managing turns",
+      "question": "Choose the natural request: “Could we ___ back to that after the timeline review?”",
+      "options": [
+        "come",
+        "return us",
+        "go ourselves",
+        "turn it"
+      ],
+      "correct": 0,
+      "explanation": "“Come back to” significa retomar un tema más adelante.",
+      "translation": "¿Podríamos volver a ese punto después de revisar la cronología?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-026",
+      "topic": "Managing turns",
+      "question": "Complete the phrase: “I don’t want to talk ___ anyone, so please stop me if I do.”",
+      "options": [
+        "above",
+        "over",
+        "on",
+        "across"
+      ],
+      "correct": 1,
+      "explanation": "“Talk over someone” significa hablar al mismo tiempo e impedir que se le escuche.",
+      "translation": "No quiero hablar por encima de nadie, así que paradme si lo hago."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-027",
+      "topic": "Presenting findings",
+      "question": "Choose the clearest transition: “Let me ___ you through the key findings.”",
+      "options": [
+        "bring",
+        "pass",
+        "take",
+        "move"
+      ],
+      "correct": 2,
+      "explanation": "“Take someone through” introduce una explicación estructurada paso a paso.",
+      "translation": "Permítanme repasar con ustedes los hallazgos principales."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-028",
+      "topic": "Presenting findings",
+      "question": "Complete the sentence: “The main point to ___ is that the activity was contained.”",
+      "options": [
+        "take out",
+        "bring home out",
+        "retain up",
+        "take away"
+      ],
+      "correct": 3,
+      "explanation": "“Takeaway” o “point to take away” se refiere a la idea principal que debe recordarse.",
+      "translation": "La idea principal es que la actividad fue contenida."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-029",
+      "topic": "Presenting findings",
+      "question": "Choose the natural wording: “As you can see ___ this timeline, the events occurred within six minutes.”",
+      "options": [
+        "from",
+        "in",
+        "by looking of",
+        "according at"
+      ],
+      "correct": 0,
+      "explanation": "“See from” introduce la fuente visual de una conclusión.",
+      "translation": "Como pueden ver en esta cronología, los eventos ocurrieron en un intervalo de seis minutos."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-030",
+      "topic": "Presenting findings",
+      "question": "Complete the sentence: “I’d like to draw your attention ___ the second login.”",
+      "options": [
+        "on",
+        "to",
+        "at",
+        "for"
+      ],
+      "correct": 1,
+      "explanation": "La expresión fija es “draw someone’s attention to”.",
+      "translation": "Me gustaría llamar su atención sobre el segundo inicio de sesión."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-031",
+      "topic": "Presenting findings",
+      "question": "Choose the precise phrase: “This chart ___ the number of failed sign-ins by hour.”",
+      "options": [
+        "teaches",
+        "makes visible about",
+        "shows",
+        "is showing us of"
+      ],
+      "correct": 2,
+      "explanation": "“Shows” es el verbo natural y directo para describir información visual.",
+      "translation": "Este gráfico muestra el número de inicios de sesión fallidos por hora."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-032",
+      "topic": "Presenting findings",
+      "question": "Complete the sentence: “There are three findings worth ___.”",
+      "options": [
+        "to highlight them",
+        "being highlighted us",
+        "make highlight",
+        "highlighting"
+      ],
+      "correct": 3,
+      "explanation": "Después de “worth” se usa gerundio: “worth highlighting”.",
+      "translation": "Hay tres hallazgos que merece la pena destacar."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-033",
+      "topic": "Presenting findings",
+      "question": "Choose the natural transition: “___ to the endpoint data, we found one suspicious process.”",
+      "options": [
+        "Turning",
+        "Turning us",
+        "If we turn us",
+        "Moving ourselves"
+      ],
+      "correct": 0,
+      "explanation": "“Turning to” cambia el foco a otra fuente o sección.",
+      "translation": "Pasando a los datos del endpoint, encontramos un proceso sospechoso."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-034",
+      "topic": "Presenting findings",
+      "question": "Complete the sentence: “I’ll keep the technical detail to a ___ and focus on the impact.”",
+      "options": [
+        "minimal",
+        "minimum",
+        "minor quantity",
+        "shortage"
+      ],
+      "correct": 1,
+      "explanation": "“Keep something to a minimum” significa limitarlo todo lo posible.",
+      "translation": "Reduciré al mínimo el detalle técnico y me centraré en el impacto."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-035",
+      "topic": "Explaining impact",
+      "question": "Choose the customer-friendly wording: “The service remained available, so there was no ___ disruption.”",
+      "options": [
+        "commercially",
+        "of business",
+        "business",
+        "businesses"
+      ],
+      "correct": 2,
+      "explanation": "“Business disruption” es la colocación habitual para interrupción operativa.",
+      "translation": "El servicio siguió disponible, por lo que no hubo interrupción del negocio."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-036",
+      "topic": "Explaining impact",
+      "question": "Complete the sentence: “The issue affected login performance but did not prevent users ___ the application.”",
+      "options": [
+        "to access",
+        "for access",
+        "accessing to",
+        "from accessing"
+      ],
+      "correct": 3,
+      "explanation": "La estructura correcta es “prevent someone from doing something”.",
+      "translation": "El problema afectó al rendimiento del inicio de sesión, pero no impidió que los usuarios accedieran a la aplicación."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-037",
+      "topic": "Explaining impact",
+      "question": "Choose the most precise phrase: “At this point, we have identified no impact ___ customer data.”",
+      "options": [
+        "on",
+        "in",
+        "for",
+        "against"
+      ],
+      "correct": 0,
+      "explanation": "“Impact on” es la combinación más natural para describir el efecto sobre datos o sistemas.",
+      "translation": "En este momento no hemos identificado impacto alguno en los datos de clientes."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-038",
+      "topic": "Explaining impact",
+      "question": "Complete the update: “The operational impact was limited ___ one short outage.”",
+      "options": [
+        "in",
+        "to",
+        "at",
+        "within"
+      ],
+      "correct": 1,
+      "explanation": "“Limited to” delimita el alcance del impacto.",
+      "translation": "El impacto operativo se limitó a una breve interrupción."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-039",
+      "topic": "Explaining impact",
+      "question": "Choose the natural wording: “This did not affect the service’s ___ functionality.”",
+      "options": [
+        "central of",
+        "principal one",
+        "core",
+        "mainly"
+      ],
+      "correct": 2,
+      "explanation": "“Core functionality” se refiere a las funciones esenciales del servicio.",
+      "translation": "Esto no afectó a la funcionalidad principal del servicio."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-040",
+      "topic": "Explaining impact",
+      "question": "Complete the sentence: “We understand the concern this may have ___.”",
+      "options": [
+        "made",
+        "provoked to you",
+        "produced about",
+        "caused"
+      ],
+      "correct": 3,
+      "explanation": "“Cause concern” es la colocación natural para reconocer el efecto en el cliente.",
+      "translation": "Entendemos la preocupación que esto puede haber causado."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-041",
+      "topic": "Explaining impact",
+      "question": "Choose the balanced message: “While the activity was unauthorized, the evidence indicates that its impact was ___.”",
+      "options": [
+        "contained",
+        "containing",
+        "under contain",
+        "made limitedly"
+      ],
+      "correct": 0,
+      "explanation": "“Contained” comunica que el efecto no se extendió más allá del ámbito identificado.",
+      "translation": "Aunque la actividad no estaba autorizada, las pruebas indican que su impacto quedó contenido."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-042",
+      "topic": "Explaining impact",
+      "question": "Complete the sentence: “We are still assessing the potential ___ for downstream systems.”",
+      "options": [
+        "implicatures",
+        "implications",
+        "impacts about",
+        "consequences to"
+      ],
+      "correct": 1,
+      "explanation": "“Potential implications for” expresa posibles efectos secundarios de manera profesional.",
+      "translation": "Seguimos evaluando las posibles implicaciones para los sistemas dependientes."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-043",
+      "topic": "Disagreeing",
+      "question": "Choose the tactful disagreement: “I see your point, but I’m not sure the evidence ___ that conclusion.”",
+      "options": [
+        "is supporting to",
+        "sustains with",
+        "supports",
+        "supports to"
+      ],
+      "correct": 2,
+      "explanation": "“Evidence supports a conclusion” es la construcción correcta, sin preposición.",
+      "translation": "Entiendo tu punto, pero no estoy segura de que las pruebas respalden esa conclusión."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-044",
+      "topic": "Disagreeing",
+      "question": "Complete the sentence: “I’d look at it slightly ___.”",
+      "options": [
+        "different",
+        "in a different form",
+        "with difference",
+        "differently"
+      ],
+      "correct": 3,
+      "explanation": "Se necesita el adverbio “differently” para modificar “look at”.",
+      "translation": "Yo lo vería de una forma ligeramente distinta."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-045",
+      "topic": "Disagreeing",
+      "question": "Choose the diplomatic phrase: “I’m not sure I ___ agree with that assessment.”",
+      "options": [
+        "fully",
+        "full",
+        "in full way",
+        "at all complete"
+      ],
+      "correct": 0,
+      "explanation": "“Fully agree” matiza el desacuerdo y mantiene un tono colaborativo.",
+      "translation": "No estoy segura de estar totalmente de acuerdo con esa evaluación."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-046",
+      "topic": "Disagreeing",
+      "question": "Complete the response: “That’s one possibility, ___ we should also consider credential sharing.”",
+      "options": [
+        "although",
+        "but",
+        "however that",
+        "despite"
+      ],
+      "correct": 1,
+      "explanation": "“But” conecta correctamente dos posibilidades dentro de la misma oración.",
+      "translation": "Esa es una posibilidad, pero también deberíamos considerar el uso compartido de credenciales."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-047",
+      "topic": "Disagreeing",
+      "question": "Choose the natural wording: “I may be missing something, but how does that ___ with the timestamp?”",
+      "options": [
+        "match to",
+        "be fitting",
+        "fit",
+        "accord itself"
+      ],
+      "correct": 2,
+      "explanation": "“Fit with” pide explicar cómo encajan dos elementos de evidencia.",
+      "translation": "Puede que se me escape algo, pero ¿cómo encaja eso con la marca temporal?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-048",
+      "topic": "Disagreeing",
+      "question": "Complete the sentence: “I would be cautious ___ calling this a confirmed compromise.”",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "about"
+      ],
+      "correct": 3,
+      "explanation": "“Be cautious about doing something” es la construcción natural.",
+      "translation": "Sería prudente antes de calificar esto como un compromiso confirmado."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-049",
+      "topic": "Disagreeing",
+      "question": "Choose the constructive response: “I agree with the recommendation, but I think we should ___ the rationale.”",
+      "options": [
+        "strengthen",
+        "make stronger up",
+        "fortify about",
+        "put more strong"
+      ],
+      "correct": 0,
+      "explanation": "“Strengthen the rationale” significa aportar una justificación más sólida.",
+      "translation": "Estoy de acuerdo con la recomendación, pero creo que deberíamos reforzar la justificación."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-050",
+      "topic": "Disagreeing",
+      "question": "Complete the phrase: “Can we agree to ___ this open until we have the proxy logs?”",
+      "options": [
+        "maintain it as",
+        "keep",
+        "leave up",
+        "continue it being"
+      ],
+      "correct": 1,
+      "explanation": "“Keep this open” es una forma natural de posponer la conclusión.",
+      "translation": "¿Podemos acordar mantener este punto abierto hasta disponer de los registros del proxy?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-051",
+      "topic": "Recommendations",
+      "question": "Choose the professional phrasing: “Our recommendation would be to ___ the affected credentials.”",
+      "options": [
+        "make rotation of",
+        "change up",
+        "rotate",
+        "renovate"
+      ],
+      "correct": 2,
+      "explanation": "“Rotate credentials” es el término técnico habitual para sustituirlas de forma controlada.",
+      "translation": "Nuestra recomendación sería rotar las credenciales afectadas."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-052",
+      "topic": "Recommendations",
+      "question": "Complete the sentence: “We suggest ___ enhanced monitoring for the next seven days.”",
+      "options": [
+        "to enable",
+        "that enable",
+        "for enabling of",
+        "enabling"
+      ],
+      "correct": 3,
+      "explanation": "Después de “suggest” se usa gerundio cuando no se especifica un sujeto.",
+      "translation": "Sugerimos habilitar una monitorización reforzada durante los próximos siete días."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-053",
+      "topic": "Recommendations",
+      "question": "Choose the natural wording: “It would be ___ to review access for dormant accounts.”",
+      "options": [
+        "prudent",
+        "prudent enough of",
+        "of prudence",
+        "prudently"
+      ],
+      "correct": 0,
+      "explanation": "Después de “would be” se necesita el adjetivo “prudent”.",
+      "translation": "Sería prudente revisar el acceso de las cuentas inactivas."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-054",
+      "topic": "Recommendations",
+      "question": "Complete the sentence: “This is not urgent, but it should be addressed ___ the next maintenance window.”",
+      "options": [
+        "inside",
+        "during",
+        "by the course of",
+        "while of"
+      ],
+      "correct": 1,
+      "explanation": "“During the next maintenance window” sitúa la acción dentro de un periodo previsto.",
+      "translation": "No es urgente, pero debería abordarse durante la próxima ventana de mantenimiento."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-055",
+      "topic": "Recommendations",
+      "question": "Choose the tactful suggestion: “You may want to ___ whether the rule can be applied more broadly.”",
+      "options": [
+        "consider about",
+        "think to",
+        "consider",
+        "value if"
+      ],
+      "correct": 2,
+      "explanation": "“Consider whether” introduce una opción sin imponerla.",
+      "translation": "Quizá convenga valorar si la regla puede aplicarse de forma más amplia."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-056",
+      "topic": "Recommendations",
+      "question": "Complete the phrase: “From a risk perspective, the best course of ___ is to disable the account.”",
+      "options": [
+        "acting",
+        "measure",
+        "way",
+        "action"
+      ],
+      "correct": 3,
+      "explanation": "“Course of action” es la expresión fija para una estrategia recomendada.",
+      "translation": "Desde la perspectiva del riesgo, la mejor medida es deshabilitar la cuenta."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-057",
+      "topic": "Recommendations",
+      "question": "Choose the balanced wording: “We recommend isolation, provided it does not ___ critical operations.”",
+      "options": [
+        "disrupt",
+        "interrupt with",
+        "affect to",
+        "make disruption"
+      ],
+      "correct": 0,
+      "explanation": "“Disrupt operations” es directo y gramatical; “affect” no lleva “to”.",
+      "translation": "Recomendamos el aislamiento, siempre que no interrumpa operaciones críticas."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-058",
+      "topic": "Recommendations",
+      "question": "Complete the sentence: “The final decision will depend ___ the business impact.”",
+      "options": [
+        "of",
+        "on",
+        "from",
+        "about"
+      ],
+      "correct": 1,
+      "explanation": "La expresión fija es “depend on”.",
+      "translation": "La decisión final dependerá del impacto en el negocio."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-059",
+      "topic": "Handling questions",
+      "question": "Choose the natural response: “That’s a good question. Let me ___ the logs before I answer.”",
+      "options": [
+        "verify about",
+        "look us",
+        "check",
+        "control"
+      ],
+      "correct": 2,
+      "explanation": "“Check the logs” es una respuesta clara cuando se necesita validar un dato.",
+      "translation": "Es una buena pregunta. Déjame revisar los registros antes de responder."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-060",
+      "topic": "Handling questions",
+      "question": "Complete the sentence: “I don’t have that figure ___, but I can follow up after the call.”",
+      "options": [
+        "in my hand",
+        "at hand me",
+        "on hand of",
+        "to hand"
+      ],
+      "correct": 3,
+      "explanation": "“To hand” significa disponible de inmediato, especialmente en inglés británico profesional.",
+      "translation": "No tengo esa cifra a mano, pero puedo hacer seguimiento después de la llamada."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-061",
+      "topic": "Handling questions",
+      "question": "Choose the honest answer: “I’d rather verify that than give you an ___ answer.”",
+      "options": [
+        "inaccurate",
+        "unexact",
+        "not precise",
+        "a wronged"
+      ],
+      "correct": 0,
+      "explanation": "“Inaccurate answer” expresa que una respuesta sin verificar podría ser incorrecta.",
+      "translation": "Prefiero verificarlo antes que darle una respuesta inexacta."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-062",
+      "topic": "Handling questions",
+      "question": "Complete the response: “The short answer is yes, but there are a few ___.”",
+      "options": [
+        "warnings about",
+        "caveats",
+        "small letters",
+        "conditions behind"
+      ],
+      "correct": 1,
+      "explanation": "“Caveats” son reservas o condiciones que matizan una respuesta.",
+      "translation": "La respuesta breve es sí, pero hay algunas salvedades."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-063",
+      "topic": "Handling questions",
+      "question": "Choose the natural phrase: “Does that ___ your question?”",
+      "options": [
+        "respond to",
+        "solve to",
+        "answer",
+        "reply"
+      ],
+      "correct": 2,
+      "explanation": "“Answer your question” comprueba si la explicación ha sido suficiente.",
+      "translation": "¿Responde eso a tu pregunta?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-064",
+      "topic": "Handling questions",
+      "question": "Complete the sentence: “I’ll need to ___ that with the engineering team.”",
+      "options": [
+        "confirm me",
+        "make sure about",
+        "validate us of",
+        "confirm"
+      ],
+      "correct": 3,
+      "explanation": "“Confirm that with someone” indica que se verificará la información con la fuente adecuada.",
+      "translation": "Tendré que confirmarlo con el equipo de ingeniería."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-065",
+      "topic": "Handling questions",
+      "question": "Choose the professional response: “We have not assessed that scenario, so I don’t want to ___.”",
+      "options": [
+        "speculate",
+        "make speculations us",
+        "suppose it up",
+        "invent about"
+      ],
+      "correct": 0,
+      "explanation": "“Speculate” reconoce con claridad que no hay base suficiente para responder.",
+      "translation": "No hemos evaluado ese escenario, así que no quiero especular."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-066",
+      "topic": "Handling questions",
+      "question": "Complete the phrase: “Could we take that question ___ and come back with a written answer?”",
+      "options": [
+        "out of line",
+        "offline",
+        "outside",
+        "apart"
+      ],
+      "correct": 1,
+      "explanation": "“Take something offline” significa tratarlo fuera de la reunión para no desviarla.",
+      "translation": "¿Podemos tratar esa pregunta fuera de la reunión y volver con una respuesta por escrito?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-067",
+      "topic": "Customer concerns",
+      "question": "Choose the empathetic response: “I understand why that would be ___.”",
+      "options": [
+        "concerned",
+        "of concern you",
+        "concerning",
+        "worry"
+      ],
+      "correct": 2,
+      "explanation": "“Concerning” describe algo que provoca preocupación; “concerned” describe a la persona.",
+      "translation": "Entiendo por qué eso resultaría preocupante."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-068",
+      "topic": "Customer concerns",
+      "question": "Complete the sentence: “We take this issue ___ and are prioritizing the review.”",
+      "options": [
+        "serious",
+        "with seriousness",
+        "hardly",
+        "seriously"
+      ],
+      "correct": 3,
+      "explanation": "“Take something seriously” es la expresión natural para mostrar prioridad.",
+      "translation": "Nos tomamos este asunto en serio y estamos dando prioridad a la revisión."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-069",
+      "topic": "Customer concerns",
+      "question": "Choose the reassuring but accurate wording: “We have contained the known activity, and there is no evidence of further spread ___.”",
+      "options": [
+        "at present",
+        "in the actual",
+        "for now time",
+        "at the present day"
+      ],
+      "correct": 0,
+      "explanation": "“At present” limita la afirmación al conocimiento actual sin prometer en exceso.",
+      "translation": "Hemos contenido la actividad conocida y por el momento no hay pruebas de una mayor propagación."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-070",
+      "topic": "Customer concerns",
+      "question": "Complete the sentence: “I appreciate that this is time-___ for your team.”",
+      "options": [
+        "sensible",
+        "sensitive",
+        "critical of time",
+        "pressed"
+      ],
+      "correct": 1,
+      "explanation": "“Time-sensitive” describe una cuestión que requiere atención rápida.",
+      "translation": "Entiendo que este asunto es urgente para su equipo."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-071",
+      "topic": "Customer concerns",
+      "question": "Choose the natural response: “We will keep you ___ as the investigation progresses.”",
+      "options": [
+        "actualized",
+        "informed up",
+        "updated",
+        "under update"
+      ],
+      "correct": 2,
+      "explanation": "“Keep someone updated” significa comunicar avances de forma continua.",
+      "translation": "Le mantendremos informado a medida que avance la investigación."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-072",
+      "topic": "Customer concerns",
+      "question": "Complete the sentence: “I want to be transparent ___ what we know and what remains uncertain.”",
+      "options": [
+        "of",
+        "with respect about",
+        "on regarding",
+        "about"
+      ],
+      "correct": 3,
+      "explanation": "“Transparent about” introduce aquello que se comunica con claridad.",
+      "translation": "Quiero ser transparente sobre lo que sabemos y lo que sigue siendo incierto."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-073",
+      "topic": "Customer concerns",
+      "question": "Choose the balanced promise: “We will share the next update by 16:00, even if there are no ___ findings.”",
+      "options": [
+        "new",
+        "novelty",
+        "newly",
+        "additional of"
+      ],
+      "correct": 0,
+      "explanation": "“New findings” es la expresión natural para avances de la investigación.",
+      "translation": "Compartiremos la próxima actualización antes de las 16:00, aunque no haya nuevos hallazgos."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-074",
+      "topic": "Customer concerns",
+      "question": "Complete the response: “Thank you for raising that concern. We will ___ it in the final report.”",
+      "options": [
+        "attend to about",
+        "address",
+        "answer to",
+        "cover about"
+      ],
+      "correct": 1,
+      "explanation": "“Address a concern” significa tratarlo o responderlo de forma explícita.",
+      "translation": "Gracias por plantear esa preocupación. La abordaremos en el informe final."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-075",
+      "topic": "Action items",
+      "question": "Choose the natural summary: “Let’s ___ the actions before we close.”",
+      "options": [
+        "resume",
+        "remember us",
+        "recap",
+        "make a recapitulation of"
+      ],
+      "correct": 2,
+      "explanation": "“Recap” significa resumir brevemente los puntos acordados.",
+      "translation": "Repasemos las acciones antes de cerrar."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-076",
+      "topic": "Action items",
+      "question": "Complete the sentence: “The identity team will ___ ownership of the password resets.”",
+      "options": [
+        "make",
+        "have over",
+        "own up",
+        "take"
+      ],
+      "correct": 3,
+      "explanation": "“Take ownership of” asigna responsabilidad de forma clara.",
+      "translation": "El equipo de identidad asumirá la responsabilidad de los restablecimientos de contraseña."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-077",
+      "topic": "Action items",
+      "question": "Choose the clearest question: “Who will be ___ for providing the proxy logs?”",
+      "options": [
+        "responsible",
+        "in charge to",
+        "responsable",
+        "accounted"
+      ],
+      "correct": 0,
+      "explanation": "“Responsible for” va seguido de gerundio.",
+      "translation": "¿Quién será responsable de proporcionar los registros del proxy?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-078",
+      "topic": "Action items",
+      "question": "Complete the sentence: “We agreed to complete the review ___ Friday.”",
+      "options": [
+        "until",
+        "by",
+        "in",
+        "for"
+      ],
+      "correct": 1,
+      "explanation": "“By Friday” fija una fecha límite; “until” indicaría continuidad hasta entonces.",
+      "translation": "Acordamos completar la revisión antes del viernes."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-079",
+      "topic": "Action items",
+      "question": "Choose the natural wording: “I’ll send the meeting notes and action ___ this afternoon.”",
+      "options": [
+        "points of action",
+        "tasks points",
+        "items",
+        "acts"
+      ],
+      "correct": 2,
+      "explanation": "“Action items” es el término establecido para tareas acordadas.",
+      "translation": "Enviaré esta tarde las notas de la reunión y las acciones acordadas."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-080",
+      "topic": "Action items",
+      "question": "Complete the question: “Is there anything else we need to ___ before the next call?”",
+      "options": [
+        "solve out",
+        "leave solved",
+        "give solution",
+        "resolve"
+      ],
+      "correct": 3,
+      "explanation": "“Resolve an issue” es la colocación profesional adecuada.",
+      "translation": "¿Hay algo más que debamos resolver antes de la próxima llamada?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-081",
+      "topic": "Action items",
+      "question": "Choose the precise phrase: “This action is ___ the customer, with support from the SOC.”",
+      "options": [
+        "owned by",
+        "property of",
+        "in charge by",
+        "responsibility from"
+      ],
+      "correct": 0,
+      "explanation": "“Owned by” identifica de forma concisa al responsable de una acción.",
+      "translation": "Esta acción es responsabilidad del cliente, con apoyo del SOC."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-082",
+      "topic": "Action items",
+      "question": "Complete the sentence: “Please let me know if I have ___ anything.”",
+      "options": [
+        "forgotten out",
+        "missed",
+        "left of",
+        "omitted about"
+      ],
+      "correct": 1,
+      "explanation": "“Missed anything” pregunta si quedó algún punto sin recoger.",
+      "translation": "Por favor, indíqueme si se me ha escapado algo."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-083",
+      "topic": "Scheduling",
+      "question": "Choose the natural question: “Would the same time tomorrow ___ for everyone?”",
+      "options": [
+        "function",
+        "be working good",
+        "work",
+        "suit with"
+      ],
+      "correct": 2,
+      "explanation": "“Does a time work for you?” es una forma habitual de comprobar disponibilidad.",
+      "translation": "¿Le vendría bien a todo el mundo la misma hora mañana?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-084",
+      "topic": "Scheduling",
+      "question": "Complete the sentence: “Could we move the call ___ by 30 minutes?”",
+      "options": [
+        "behind",
+        "later on of",
+        "after",
+        "back"
+      ],
+      "correct": 3,
+      "explanation": "“Move a meeting back” significa retrasarla; el contexto especifica cuánto.",
+      "translation": "¿Podríamos retrasar la llamada 30 minutos?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-085",
+      "topic": "Scheduling",
+      "question": "Choose the clearest phrase: “I’m afraid I have a ___ conflict at that time.”",
+      "options": [
+        "scheduling",
+        "schedule of",
+        "calendarized",
+        "timing with"
+      ],
+      "correct": 0,
+      "explanation": "“Scheduling conflict” es la colocación habitual para dos compromisos simultáneos.",
+      "translation": "Me temo que tengo un conflicto de agenda a esa hora."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-086",
+      "topic": "Scheduling",
+      "question": "Complete the sentence: “I’ll send a new invite ___ the updated time.”",
+      "options": [
+        "of",
+        "with",
+        "for about",
+        "including of"
+      ],
+      "correct": 1,
+      "explanation": "“With the updated time” indica la información que contendrá la invitación.",
+      "translation": "Enviaré una nueva invitación con la hora actualizada."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-087",
+      "topic": "Closing a meeting",
+      "question": "Choose the natural close: “If there are no further questions, I think we can ___ it there.”",
+      "options": [
+        "let",
+        "finish us",
+        "leave",
+        "close up it"
+      ],
+      "correct": 2,
+      "explanation": "“Leave it there” cierra el tema de manera natural y neutral.",
+      "translation": "Si no hay más preguntas, creo que podemos dejarlo aquí."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-088",
+      "topic": "Closing a meeting",
+      "question": "Complete the sentence: “Thank you for your time and for the ___ discussion.”",
+      "options": [
+        "constructional",
+        "built up",
+        "constructor",
+        "constructive"
+      ],
+      "correct": 3,
+      "explanation": "“Constructive discussion” describe una conversación útil y orientada a soluciones.",
+      "translation": "Gracias por su tiempo y por la conversación constructiva."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-089",
+      "topic": "Closing a meeting",
+      "question": "Choose the professional wording: “We’ll follow up ___ writing with the agreed actions.”",
+      "options": [
+        "in",
+        "by",
+        "on",
+        "through"
+      ],
+      "correct": 0,
+      "explanation": "La expresión correcta es “in writing”.",
+      "translation": "Haremos seguimiento por escrito con las acciones acordadas."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-090",
+      "topic": "Closing a meeting",
+      "question": "Complete the sentence: “We’ll reconvene once the forensic review ___ complete.”",
+      "options": [
+        "will be",
+        "is",
+        "would be",
+        "being"
+      ],
+      "correct": 1,
+      "explanation": "En una cláusula temporal con “once” se usa presente para hablar del futuro.",
+      "translation": "Volveremos a reunirnos cuando finalice la revisión forense."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-091",
+      "topic": "Closing a meeting",
+      "question": "Choose the natural phrase: “Thanks again. We’ll be ___ shortly with the next update.”",
+      "options": [
+        "on contact",
+        "contacting to you",
+        "in touch",
+        "with touch"
+      ],
+      "correct": 2,
+      "explanation": "“Be in touch” significa volver a contactar de forma profesional.",
+      "translation": "Gracias de nuevo. Nos pondremos en contacto en breve con la próxima actualización."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-092",
+      "topic": "Closing a meeting",
+      "question": "Complete the close: “Please feel free to reach ___ if anything urgent comes up.”",
+      "options": [
+        "us out",
+        "to outside",
+        "up",
+        "out"
+      ],
+      "correct": 3,
+      "explanation": "“Reach out” significa ponerse en contacto; puede usarse sin objeto expreso en este contexto.",
+      "translation": "No dude en ponerse en contacto si surge algo urgente."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-093",
+      "topic": "Closing a meeting",
+      "question": "Choose the concise ending: “That ___ everything on our agenda.”",
+      "options": [
+        "covers",
+        "is covering about",
+        "completes with",
+        "includes up"
+      ],
+      "correct": 0,
+      "explanation": "“Covers everything” indica que se han tratado todos los puntos.",
+      "translation": "Eso cubre todo lo incluido en nuestro orden del día."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-094",
+      "topic": "Closing a meeting",
+      "question": "Complete the sentence: “I’ll give everyone a few minutes ___ before the next meeting.”",
+      "options": [
+        "again",
+        "back",
+        "returned",
+        "to return"
+      ],
+      "correct": 1,
+      "explanation": "“Give someone time back” reconoce que la reunión ha terminado antes de lo previsto.",
+      "translation": "Devolveré a todos unos minutos antes de la siguiente reunión."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-095",
+      "topic": "Scheduling",
+      "question": "Choose the natural question: “Could we bring the meeting ___ to 09:00?”",
+      "options": [
+        "front",
+        "before up",
+        "forward",
+        "earlier of"
+      ],
+      "correct": 2,
+      "explanation": "“Bring a meeting forward” significa adelantarla a una hora anterior.",
+      "translation": "¿Podríamos adelantar la reunión a las 09:00?"
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-096",
+      "topic": "Scheduling",
+      "question": "Complete the sentence: “I’m available any time ___ 14:00.”",
+      "options": [
+        "behind",
+        "posterior to of",
+        "following of",
+        "after"
+      ],
+      "correct": 3,
+      "explanation": "“After 14:00” indica de forma natural el inicio de la disponibilidad.",
+      "translation": "Estoy disponible en cualquier momento después de las 14:00."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-097",
+      "topic": "Scheduling",
+      "question": "Choose the clearest wording: “Let’s allow an hour, ___ the discussion runs long.”",
+      "options": [
+        "in case",
+        "in the case of",
+        "for if",
+        "by case"
+      ],
+      "correct": 0,
+      "explanation": "“In case” introduce una precaución ante una posibilidad.",
+      "translation": "Reservemos una hora, por si la conversación se alarga."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-098",
+      "topic": "Follow-up",
+      "question": "Complete the sentence: “I’ll circulate the updated timeline ___ everyone on the call.”",
+      "options": [
+        "for to",
+        "to",
+        "among to",
+        "at"
+      ],
+      "correct": 1,
+      "explanation": "“Circulate something to people” significa distribuirlo entre los participantes.",
+      "translation": "Distribuiré la cronología actualizada a todos los participantes de la llamada."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-099",
+      "topic": "Follow-up",
+      "question": "Choose the natural promise: “We’ll get ___ to you with a confirmed answer tomorrow.”",
+      "options": [
+        "returned",
+        "again back",
+        "back",
+        "in return"
+      ],
+      "correct": 2,
+      "explanation": "“Get back to someone” significa volver a contactar con una respuesta.",
+      "translation": "Volveremos a ponernos en contacto con una respuesta confirmada mañana."
+    },
+    {
+      "id": "ne-34-meetings-customer-communication-natural-english-100",
+      "topic": "Follow-up",
+      "question": "Complete the sentence: “I’ll make sure the open question is captured in the meeting ___.”",
+      "options": [
+        "minute",
+        "notes minute",
+        "protocol",
+        "minutes"
+      ],
+      "correct": 3,
+      "explanation": "“Meeting minutes” son el acta formal de una reunión.",
+      "translation": "Me aseguraré de que la pregunta pendiente quede recogida en el acta de la reunión."
+    }
+  ],
+  "category": "natural"
+}

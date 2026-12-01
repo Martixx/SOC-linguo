@@ -1,5 +1,9 @@
 # SOC-linguo
 
+*Que el inglés no sea el incidente. Practica gramática e inglés natural con situaciones de SOC.*
+
+**🎮 [Entra a jugar a SOC-linguo](https://martixx.github.io/SOC-linguo/) 🎮**
+
 **SOC-linguo** es una aplicación web local y ampliable para practicar inglés aplicado a ciberseguridad, operaciones SOC y comunicación profesional con clientes.
 
 El proyecto nace como una herramienta de aprendizaje continuo. La colección actual es solo el punto de partida: se pueden añadir nuevas baterías de preguntas, ampliar las existentes y crear nuevos bloques sin modificar el código principal.
@@ -18,26 +22,28 @@ Tiempos verbales, formas verbales, modales, condicionales, artículos, sustantiv
 
 Inglés profesional para:
 
-- presentar incidentes con claridad;
-- explicar evidencias e incertidumbre;
-- comunicar recomendaciones y riesgo;
-- presentar métricas y tendencias;
-- responder preguntas y gestionar desacuerdos;
-- explicar detecciones y procesos SOC;
-- utilizar conectores naturales en presentaciones;
-- comunicar procesos, dependencias y próximos pasos.
+- Presentar incidentes con claridad.
+- Explicar evidencias e incertidumbre.
+- Comunicar recomendaciones y riesgo.
+- Presentar métricas y tendencias.
+- Responder preguntas y gestionar desacuerdos.
+- Explicar detecciones y procesos SOC.
+- Utilizar conectores naturales en presentaciones.
+- Comunicar procesos, dependencias y próximos pasos.
+- **Redactar actualizaciones de respuesta a incidentes.**
+- **Participar en reuniones y comunicaciones con clientes.**
+- **Explicar investigaciones, hallazgos y conclusiones de forma natural y profesional.**
 
 ## Colección actual
 
-La versión inicial del repositorio incluye:
+La colección ampliada incluye:
 
-- **1.910 preguntas** al cargar la colección completa;
-- **33 baterías** en total;
-- **1 batería integrada** de fundamentos, con 100 preguntas;
-- **24 baterías de gramática y fundamentos**, con 1.010 preguntas;
-- **8 baterías de Natural English**, con 800 preguntas.
+- **2.210 preguntas** al cargar la colección completa.
+- **36 baterías** en total.
+- **1 batería integrada** de fundamentos, con 100 preguntas.
+- **24 baterías de gramática y fundamentos**, con 1.010 preguntas.
+- **11 baterías de Natural English**, con 1.100 preguntas.
 
-Estas cifras describen la versión inicial y aumentarán a medida que se incorporen nuevas baterías y revisiones.
 
 ## Funciones principales
 
@@ -62,9 +68,17 @@ Estas cifras describen la versión inicial y aumentarán a medida que se incorpo
 2. Abre `index.html` con Microsoft Edge, Google Chrome o Mozilla Firefox.
 3. Pulsa **Importar batería**.
 4. Selecciona uno o varios archivos de `batteries/normal` y `batteries/natural-english`.
-5. Para cargar la colección completa, selecciona los 32 JSON y marca **Sustituir las baterías importadas actuales**.
+5. Para cargar la colección completa, selecciona los **35 archivos JSON** y marca **Sustituir las baterías importadas actuales**.
 
 Las baterías y el progreso se guardan únicamente en el navegador utilizado.
+
+### Jugar desde GitHub Pages
+
+Puedes acceder directamente desde:
+
+**🎮 [Jugar a SOC-linguo](https://martixx.github.io/SOC-linguo/) 🎮**
+
+La aplicación se ejecuta en el navegador. Cada usuario puede importar las baterías que quiera utilizar.
 
 ### Publicar con GitHub Pages
 
@@ -74,23 +88,8 @@ Las baterías y el progreso se guardan únicamente en el navegador utilizado.
 4. Selecciona la rama `main` y la carpeta `/ (root)`.
 5. Guarda los cambios.
 
-GitHub Pages publicará `index.html` como página principal. Cada usuario podrá importar las baterías que quiera utilizar.
+GitHub Pages publicará `index.html` como página principal.
 
-## Estructura del repositorio
-
-```text
-SOC-linguo/
-├── index.html
-├── README.md
-├── LICENSE
-├── .gitignore
-├── batteries/
-│   ├── normal/
-│   └── natural-english/
-└── tools/
-    ├── normalize_english_soc_lab.py
-    └── prepare-github.ps1
-```
 
 ## Añadir nuevas baterías
 
@@ -100,13 +99,13 @@ SOC-linguo está diseñado para seguir creciendo. Una batería nueva puede impor
 
 ```json
 {
-  "name": "33 · Nuevo tema · Normal",
+  "name": "36 · Nuevo tema · Normal",
   "category": "normal",
   "version": 1,
   "description": "Descripción breve de la batería.",
   "questions": [
     {
-      "id": "33-001",
+      "id": "36-001",
       "topic": "Nuevo tema",
       "question": "We ___ review the logs before drawing a conclusion.",
       "options": ["should", "should to", "are should", "must to"],
@@ -120,7 +119,7 @@ SOC-linguo está diseñado para seguir creciendo. Una batería nueva puede impor
 
 Valores permitidos para `category`:
 
-- `normal`: gramática, vocabulario y fundamentos;
+- `normal`: gramática, vocabulario y fundamentos.
 - `natural`: comunicación profesional y Natural English.
 
 ### Convención de nombres
@@ -135,6 +134,9 @@ Ejemplos:
 ```text
 21 · Modal verbs · Normal
 18 · Explaining detections and SOC processes · Natural English
+33 · Incident Response Updates · Natural English
+34 · Meetings & Customer Communication · Natural English
+35 · Explaining Investigations · Natural English
 ```
 
 El número de preguntas no se incluye en el nombre porque la interfaz lo calcula automáticamente.
@@ -143,46 +145,16 @@ El número de preguntas no se incluye en el nombre porque la interfaz lo calcula
 
 Antes de añadir una batería:
 
-- usa identificadores únicos para todas las preguntas;
-- incluye cuatro opciones plausibles;
-- distribuye las respuestas correctas entre A, B, C y D;
-- evita distractores absurdos o demasiado evidentes;
-- añade una explicación centrada en el inglés;
-- incluye una traducción natural al español;
-- evita que la respuesta dependa de conocimientos técnicos discutibles;
-- revisa repeticiones, ambigüedades y frases poco naturales;
-- valida la importación en SOC-linguo antes de publicar.
+- Usa identificadores únicos para todas las preguntas.
+- Incluye cuatro opciones plausibles.
+- Distribuye las respuestas correctas entre A, B, C y D.
+- Evita distractores absurdos o demasiado evidentes.
+- Añade una explicación centrada en el inglés.
+- Incluye una traducción natural al español.
+- Evita que la respuesta dependa de conocimientos técnicos discutibles.
+- Revisa repeticiones, ambigüedades y frases poco naturales.
+- Valida la importación en SOC-linguo antes de publicar.
 
-## Preparar la colección para GitHub
-
-El script `tools/prepare-github.ps1` valida la colección normalizada y distribuye las baterías según su categoría.
-
-```powershell
-Set-ExecutionPolicy -Scope Process Bypass
-.\tools\prepare-github.ps1
-```
-
-La validación inicial espera:
-
-- 24 baterías `normal`;
-- 8 baterías `natural`;
-- 32 JSON;
-- 1.810 preguntas importables.
-
-Si la colección crece, estos valores deberán actualizarse en el script o sustituirse por una validación dinámica.
-
-## Próximas mejoras
-
-Algunas líneas previstas para futuras versiones:
-
-- nuevas baterías de gramática, vocabulario y Natural English;
-- ejercicios específicos para reuniones, presentaciones e incident updates;
-- exportación e importación del progreso;
-- búsqueda y filtrado avanzado de baterías;
-- catálogo de baterías disponible desde la propia interfaz;
-- carga opcional de la colección publicada en GitHub;
-- ejercicios adicionales de producción escrita y corrección;
-- mejoras de accesibilidad y experiencia móvil.
 
 ## Privacidad
 
@@ -194,8 +166,8 @@ Cambiar de navegador, cambiar de dispositivo, abrir el HTML desde otra ubicació
 
 La aplicación está diseñada para navegadores modernos como:
 
-- Microsoft Edge;
-- Google Chrome;
+- Microsoft Edge.
+- Google Chrome.
 - Mozilla Firefox.
 
 La apertura de archivos HTML locales y la persistencia del almacenamiento pueden variar en dispositivos móviles, especialmente en iOS.
@@ -206,12 +178,12 @@ Las propuestas de nuevas baterías, correcciones y mejoras son bienvenidas media
 
 Al proponer contenido nuevo, indica:
 
-- categoría;
-- nivel o dificultad aproximada;
-- objetivo lingüístico;
-- número de preguntas;
-- tipo de contexto SOC utilizado;
-- validaciones realizadas.
+- Categoría.
+- Nivel o dificultad aproximada.
+- Objetivo lingüístico.
+- Número de preguntas.
+- Tipo de contexto SOC utilizado.
+- Validaciones realizadas.
 
 ## Licencia
 

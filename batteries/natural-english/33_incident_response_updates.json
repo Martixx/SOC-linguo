@@ -1,0 +1,1408 @@
+{
+  "name": "33 · Incident response updates · Natural English",
+  "description": "Natural English for concise, accurate and appropriately cautious incident updates: scope, evidence, containment, risk, next steps and closure.",
+  "version": 2,
+  "questions": [
+    {
+      "id": "ne-33-incident-response-updates-natural-english-001",
+      "topic": "Initial assessment",
+      "question": "Choose the most natural update: “___, this appears to be an isolated endpoint compromise.”",
+      "options": [
+        "Based on what we know so far",
+        "With what we know until now",
+        "According to what we are knowing",
+        "For the information we know already"
+      ],
+      "correct": 0,
+      "explanation": "“Based on what we know so far” expresa una conclusión provisional y deja claro que puede cambiar con nueva evidencia.",
+      "translation": "Según lo que sabemos hasta ahora, parece tratarse del compromiso de un único endpoint."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-002",
+      "topic": "Initial assessment",
+      "question": "Complete the update: “We are still ___ the scope of the incident.”",
+      "options": [
+        "working for determining",
+        "working to determine",
+        "working in determine",
+        "working on know"
+      ],
+      "correct": 1,
+      "explanation": "“Work to determine” es una combinación natural para una tarea de análisis todavía abierta.",
+      "translation": "Seguimos trabajando para determinar el alcance del incidente."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-003",
+      "topic": "Initial assessment",
+      "question": "Choose the clearest wording: “At this stage, we ___ evidence of lateral movement.”",
+      "options": [
+        "did not find some",
+        "are not finding no",
+        "have not found any",
+        "have found no any"
+      ],
+      "correct": 2,
+      "explanation": "El present perfect conecta la búsqueda realizada hasta ahora con la situación actual; “any” encaja en la negativa.",
+      "translation": "En este momento no hemos encontrado pruebas de movimiento lateral."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-004",
+      "topic": "Initial assessment",
+      "question": "Complete the sentence: “The alert is being treated as ___ until we complete the initial triage.”",
+      "options": [
+        "possible malicious",
+        "potentially malign",
+        "possiblely malicious",
+        "potentially malicious"
+      ],
+      "correct": 3,
+      "explanation": "“Potentially malicious” es la colocación natural para indicar sospecha sin afirmar un compromiso.",
+      "translation": "La alerta se está tratando como potencialmente maliciosa hasta completar el triaje inicial."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-005",
+      "topic": "Scope",
+      "question": "Choose the most precise update: “So far, the activity appears to be ___ one user account.”",
+      "options": [
+        "limited to",
+        "limited in",
+        "bounded on",
+        "contained at"
+      ],
+      "correct": 0,
+      "explanation": "“Limited to” delimita el alcance observado sin afirmar que la investigación haya terminado.",
+      "translation": "Por ahora, la actividad parece limitarse a una cuenta de usuario."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-006",
+      "topic": "Scope",
+      "question": "Complete the sentence: “We are reviewing authentication logs to establish ___ any other accounts were affected.”",
+      "options": [
+        "if or not that",
+        "whether",
+        "that if",
+        "about whether or not did"
+      ],
+      "correct": 1,
+      "explanation": "“Establish whether” introduce de forma natural una cuestión que la evidencia debe resolver.",
+      "translation": "Estamos revisando los registros de autenticación para determinar si se vio afectada alguna otra cuenta."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-007",
+      "topic": "Scope",
+      "question": "Choose the natural phrasing: “The investigation currently covers the period ___ 08:00 and 11:30 UTC.”",
+      "options": [
+        "from",
+        "among",
+        "between",
+        "since"
+      ],
+      "correct": 2,
+      "explanation": "Con dos límites unidos por “and”, la estructura correcta es “between ... and ...”.",
+      "translation": "La investigación cubre actualmente el periodo entre las 08:00 y las 11:30 UTC."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-008",
+      "topic": "Scope",
+      "question": "Complete the update: “We have identified three hosts that require ___ review.”",
+      "options": [
+        "farther",
+        "more deeper",
+        "a furtherly",
+        "further"
+      ],
+      "correct": 3,
+      "explanation": "“Further review” es la expresión idiomática para indicar análisis adicional.",
+      "translation": "Hemos identificado tres equipos que requieren una revisión adicional."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-009",
+      "topic": "Containment",
+      "question": "Choose the clearest status: “The affected endpoint ___ from the network.”",
+      "options": [
+        "has been isolated",
+        "has isolated",
+        "was been isolating",
+        "is been isolated"
+      ],
+      "correct": 0,
+      "explanation": "El present perfect pasivo comunica una acción completada con efecto vigente.",
+      "translation": "El endpoint afectado ha sido aislado de la red."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-010",
+      "topic": "Containment",
+      "question": "Complete the sentence: “We recommend ___ the account password and revoking active sessions.”",
+      "options": [
+        "to reset of",
+        "resetting",
+        "for reset",
+        "that resetting"
+      ],
+      "correct": 1,
+      "explanation": "Después de “recommend” se usa de forma natural el gerundio cuando no se menciona un sujeto específico.",
+      "translation": "Recomendamos restablecer la contraseña de la cuenta y revocar las sesiones activas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-011",
+      "topic": "Containment",
+      "question": "Choose the most natural wording: “These measures are intended to ___ further unauthorized access.”",
+      "options": [
+        "avoid that",
+        "restrain from",
+        "prevent",
+        "impede to"
+      ],
+      "correct": 2,
+      "explanation": "“Prevent” toma directamente el objeto y expresa con claridad el objetivo de la contención.",
+      "translation": "Estas medidas pretenden evitar nuevos accesos no autorizados."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-012",
+      "topic": "Containment",
+      "question": "Complete the update: “Network containment is in place, but host remediation is still ___.”",
+      "options": [
+        "on course",
+        "in progress of",
+        "being on process",
+        "under way"
+      ],
+      "correct": 3,
+      "explanation": "“Under way” significa que el trabajo ha comenzado y continúa.",
+      "translation": "La contención de red está aplicada, pero la remediación del equipo sigue en curso."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-013",
+      "topic": "Containment",
+      "question": "Choose the cautious statement: “We believe the immediate risk has been reduced, ___ monitoring remains in place.”",
+      "options": [
+        "but",
+        "although of",
+        "despite",
+        "however that"
+      ],
+      "correct": 0,
+      "explanation": "“But” conecta correctamente la reducción del riesgo con la necesidad de mantener la vigilancia.",
+      "translation": "Creemos que el riesgo inmediato se ha reducido, pero la monitorización continúa activa."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-014",
+      "topic": "Containment",
+      "question": "Complete the sentence: “The firewall rule was deployed ___ a temporary containment measure.”",
+      "options": [
+        "like being",
+        "as",
+        "in quality of",
+        "by"
+      ],
+      "correct": 1,
+      "explanation": "“As” indica la función que cumple la regla, no una mera comparación.",
+      "translation": "La regla de firewall se desplegó como medida temporal de contención."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-015",
+      "topic": "Containment",
+      "question": "Choose the natural update: “We will keep the account disabled ___ the review is complete.”",
+      "options": [
+        "by",
+        "while after",
+        "until",
+        "during that"
+      ],
+      "correct": 2,
+      "explanation": "“Until” marca el punto en que dejará de aplicarse la medida.",
+      "translation": "Mantendremos la cuenta deshabilitada hasta que finalice la revisión."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-016",
+      "topic": "Containment",
+      "question": "Complete the sentence: “No additional action is required from the customer ___.”",
+      "options": [
+        "in this time",
+        "for the moment time",
+        "at the actual moment",
+        "at this time"
+      ],
+      "correct": 3,
+      "explanation": "“At this time” es una fórmula profesional para indicar que la situación puede cambiar.",
+      "translation": "En este momento no se requiere ninguna acción adicional por parte del cliente."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-017",
+      "topic": "Evidence",
+      "question": "Choose the most accurate wording: “The logs show a successful sign-in ___ an unfamiliar IP address.”",
+      "options": [
+        "from",
+        "by",
+        "with",
+        "on"
+      ],
+      "correct": 0,
+      "explanation": "“From” introduce el origen de la conexión.",
+      "translation": "Los registros muestran un inicio de sesión correcto desde una dirección IP desconocida."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-018",
+      "topic": "Evidence",
+      "question": "Complete the sentence: “This event occurred shortly ___ the phishing email was delivered.”",
+      "options": [
+        "behind",
+        "after",
+        "later of",
+        "following after"
+      ],
+      "correct": 1,
+      "explanation": "“Shortly after” expresa una secuencia temporal cercana sin redundancia.",
+      "translation": "Este evento ocurrió poco después de que se entregara el correo de phishing."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-019",
+      "topic": "Evidence",
+      "question": "Choose the clearest update: “We found no indication that the attachment ___.”",
+      "options": [
+        "was opening",
+        "has open",
+        "was opened",
+        "did opened"
+      ],
+      "correct": 2,
+      "explanation": "La pasiva “was opened” se centra en la acción sobre el adjunto.",
+      "translation": "No encontramos indicios de que el archivo adjunto se abriera."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-020",
+      "topic": "Evidence",
+      "question": "Complete the sentence: “The available telemetry is ___ with credential misuse.”",
+      "options": [
+        "coherent",
+        "according",
+        "compatible of",
+        "consistent"
+      ],
+      "correct": 3,
+      "explanation": "“Consistent with” indica que la evidencia encaja con una hipótesis sin demostrarla por sí sola.",
+      "translation": "La telemetría disponible es compatible con un uso indebido de credenciales."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-021",
+      "topic": "Evidence",
+      "question": "Choose the cautious phrasing: “The sequence of events ___ that the account may have been compromised.”",
+      "options": [
+        "suggests",
+        "confirms beyond doubt",
+        "proves surely",
+        "is meaning"
+      ],
+      "correct": 0,
+      "explanation": "“Suggests” mantiene la distinción entre indicio y confirmación.",
+      "translation": "La secuencia de eventos sugiere que la cuenta podría haber sido comprometida."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-022",
+      "topic": "Evidence",
+      "question": "Complete the update: “We are correlating the endpoint data ___ the identity logs.”",
+      "options": [
+        "against to",
+        "with",
+        "together of",
+        "between"
+      ],
+      "correct": 1,
+      "explanation": "“Correlate X with Y” es la construcción habitual al relacionar dos fuentes.",
+      "translation": "Estamos correlacionando los datos del endpoint con los registros de identidad."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-023",
+      "topic": "Evidence",
+      "question": "Choose the natural wording: “The process execution was observed ___ the affected host.”",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "inside of"
+      ],
+      "correct": 2,
+      "explanation": "Se usa “on” para actividad observada en un sistema o dispositivo.",
+      "translation": "La ejecución del proceso se observó en el equipo afectado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-024",
+      "topic": "Evidence",
+      "question": "Complete the sentence: “The hash does not currently match ___ known malware sample in our sources.”",
+      "options": [
+        "no",
+        "some of",
+        "a none",
+        "any"
+      ],
+      "correct": 3,
+      "explanation": "En una oración negativa, “any known malware sample” es la combinación correcta.",
+      "translation": "Actualmente el hash no coincide con ninguna muestra de malware conocida en nuestras fuentes."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-025",
+      "topic": "Uncertainty",
+      "question": "Choose the most professional update: “We cannot yet ___ whether data was accessed.”",
+      "options": [
+        "confirm",
+        "assure about",
+        "certify us",
+        "make sure of"
+      ],
+      "correct": 0,
+      "explanation": "“Confirm whether” comunica una cuestión todavía no resuelta de forma precisa.",
+      "translation": "Todavía no podemos confirmar si se accedió a los datos."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-026",
+      "topic": "Uncertainty",
+      "question": "Complete the sentence: “There is currently ___ evidence to attribute the activity to a specific actor.”",
+      "options": [
+        "few enough",
+        "insufficient",
+        "not sufficient of",
+        "a lack enough"
+      ],
+      "correct": 1,
+      "explanation": "“Insufficient evidence” es una formulación concisa y profesional.",
+      "translation": "Actualmente no hay pruebas suficientes para atribuir la actividad a un actor concreto."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-027",
+      "topic": "Uncertainty",
+      "question": "Choose the cautious phrasing: “The IP address is associated with hosting infrastructure, but that alone ___ malicious activity.”",
+      "options": [
+        "does not suppose",
+        "is not meaning",
+        "does not establish",
+        "not establishes"
+      ],
+      "correct": 2,
+      "explanation": "“Does not establish” evita convertir un indicador contextual en una conclusión.",
+      "translation": "La dirección IP está asociada a infraestructura de alojamiento, pero eso por sí solo no demuestra actividad maliciosa."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-028",
+      "topic": "Uncertainty",
+      "question": "Complete the update: “This remains our leading hypothesis, ___ alternative explanations are still being considered.”",
+      "options": [
+        "despite of",
+        "even that",
+        "while of",
+        "although"
+      ],
+      "correct": 3,
+      "explanation": "“Although” introduce correctamente una reserva respecto de la hipótesis principal.",
+      "translation": "Esta sigue siendo nuestra hipótesis principal, aunque todavía se consideran explicaciones alternativas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-029",
+      "topic": "Uncertainty",
+      "question": "Choose the natural wording: “It is too early to ___ the full impact.”",
+      "options": [
+        "assess",
+        "value up",
+        "measure about",
+        "calculate on"
+      ],
+      "correct": 0,
+      "explanation": "“Assess the impact” es la colocación habitual en respuesta a incidentes.",
+      "translation": "Es demasiado pronto para evaluar el impacto total."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-030",
+      "topic": "Uncertainty",
+      "question": "Complete the sentence: “The absence of alerts does not necessarily ___ that no compromise occurred.”",
+      "options": [
+        "means to",
+        "mean",
+        "be meaning",
+        "imply us"
+      ],
+      "correct": 1,
+      "explanation": "Después de “does not”, el verbo va en forma base: “mean”.",
+      "translation": "La ausencia de alertas no significa necesariamente que no se produjera un compromiso."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-031",
+      "topic": "Uncertainty",
+      "question": "Choose the clearest caveat: “Our assessment may change ___ additional evidence becomes available.”",
+      "options": [
+        "for",
+        "by",
+        "as",
+        "during"
+      ],
+      "correct": 2,
+      "explanation": "“As” expresa que la evaluación puede evolucionar conforme aparezcan nuevos datos.",
+      "translation": "Nuestra evaluación puede cambiar a medida que se disponga de nuevas pruebas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-032",
+      "topic": "Uncertainty",
+      "question": "Complete the update: “We have not ruled ___ credential theft.”",
+      "options": [
+        "off",
+        "away",
+        "down",
+        "out"
+      ],
+      "correct": 3,
+      "explanation": "“Rule out” significa descartar una hipótesis.",
+      "translation": "No hemos descartado el robo de credenciales."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-033",
+      "topic": "Progress",
+      "question": "Choose the natural status: “The investigation is ___, and we will share material findings as they emerge.”",
+      "options": [
+        "ongoing",
+        "on going",
+        "continuing itself",
+        "still opened"
+      ],
+      "correct": 0,
+      "explanation": "“Ongoing” es el adjetivo estándar para una investigación en curso.",
+      "translation": "La investigación sigue en curso y compartiremos los hallazgos relevantes a medida que aparezcan."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-034",
+      "topic": "Progress",
+      "question": "Complete the sentence: “We have completed the initial triage and are now ___ endpoint activity.”",
+      "options": [
+        "revising over",
+        "reviewing",
+        "checking up of",
+        "making review of"
+      ],
+      "correct": 1,
+      "explanation": "“Reviewing endpoint activity” es directo y natural; “revise” no significa analizar registros.",
+      "translation": "Hemos completado el triaje inicial y ahora estamos revisando la actividad del endpoint."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-035",
+      "topic": "Progress",
+      "question": "Choose the clearest update: “Log collection is complete for two of the three systems ___.”",
+      "options": [
+        "under the scope",
+        "on reach",
+        "in scope",
+        "inside scope of"
+      ],
+      "correct": 2,
+      "explanation": "“In scope” identifica los sistemas incluidos en la investigación.",
+      "translation": "La recopilación de registros ha finalizado en dos de los tres sistemas incluidos en el alcance."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-036",
+      "topic": "Progress",
+      "question": "Complete the sentence: “The remaining host is currently ___ data.”",
+      "options": [
+        "upload",
+        "being upload",
+        "in upload of",
+        "uploading"
+      ],
+      "correct": 3,
+      "explanation": "El present continuous describe una transferencia que está ocurriendo ahora.",
+      "translation": "El equipo restante está cargando datos en este momento."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-037",
+      "topic": "Progress",
+      "question": "Choose the natural wording: “We expect to complete this phase ___ the next two hours.”",
+      "options": [
+        "within",
+        "until",
+        "by during",
+        "inside of"
+      ],
+      "correct": 0,
+      "explanation": "“Within the next two hours” significa en algún momento antes de que termine ese plazo.",
+      "translation": "Esperamos completar esta fase en las próximas dos horas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-038",
+      "topic": "Progress",
+      "question": "Complete the update: “Analysis has been delayed ___ the endpoint was offline.”",
+      "options": [
+        "because of",
+        "because",
+        "owing that of",
+        "for reason that"
+      ],
+      "correct": 1,
+      "explanation": "“Because” introduce una oración completa con sujeto y verbo.",
+      "translation": "El análisis se ha retrasado porque el endpoint estaba desconectado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-039",
+      "topic": "Progress",
+      "question": "Choose the professional phrasing: “We are ___ the customer’s response before proceeding.”",
+      "options": [
+        "waiting",
+        "waiting for to",
+        "awaiting",
+        "expecting for"
+      ],
+      "correct": 2,
+      "explanation": "“Await” lleva objeto directo y suena formal: “awaiting the customer’s response”.",
+      "translation": "Estamos a la espera de la respuesta del cliente antes de continuar."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-040",
+      "topic": "Progress",
+      "question": "Complete the sentence: “The requested logs have not yet been ___.”",
+      "options": [
+        "receiving",
+        "receive",
+        "recepted",
+        "received"
+      ],
+      "correct": 3,
+      "explanation": "El present perfect pasivo requiere el participio “received”.",
+      "translation": "Los registros solicitados aún no se han recibido."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-041",
+      "topic": "Next steps",
+      "question": "Choose the clearest transition: “___, we will review persistence mechanisms on the affected host.”",
+      "options": [
+        "As a next step",
+        "Like next step",
+        "For following",
+        "In the next of steps"
+      ],
+      "correct": 0,
+      "explanation": "“As a next step” introduce de forma natural la siguiente acción.",
+      "translation": "Como siguiente paso, revisaremos los mecanismos de persistencia en el equipo afectado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-042",
+      "topic": "Next steps",
+      "question": "Complete the sentence: “We will also check ___ similar activity across the environment.”",
+      "options": [
+        "about",
+        "for",
+        "if there has",
+        "on"
+      ],
+      "correct": 1,
+      "explanation": "“Check for” significa buscar la presencia de algo.",
+      "translation": "También comprobaremos si existe actividad similar en el entorno."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-043",
+      "topic": "Next steps",
+      "question": "Choose the natural update: “Once the image is available, we will ___ a deeper forensic review.”",
+      "options": [
+        "make",
+        "realize",
+        "conduct",
+        "perform about"
+      ],
+      "correct": 2,
+      "explanation": "“Conduct a review” es una colocación formal y habitual.",
+      "translation": "Cuando la imagen esté disponible, realizaremos una revisión forense más profunda."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-044",
+      "topic": "Next steps",
+      "question": "Complete the sentence: “We plan to validate the new rule ___ historical data.”",
+      "options": [
+        "versus to",
+        "with comparing",
+        "on",
+        "against"
+      ],
+      "correct": 3,
+      "explanation": "“Validate against” indica el conjunto de referencia usado para la validación.",
+      "translation": "Tenemos previsto validar la nueva regla con datos históricos."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-045",
+      "topic": "Next steps",
+      "question": "Choose the precise wording: “The team will monitor for recurrence ___ the next 48 hours.”",
+      "options": [
+        "over",
+        "since",
+        "until of",
+        "across from"
+      ],
+      "correct": 0,
+      "explanation": "“Over the next 48 hours” expresa un periodo continuo de vigilancia.",
+      "translation": "El equipo vigilará posibles recurrencias durante las próximas 48 horas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-046",
+      "topic": "Next steps",
+      "question": "Complete the update: “If no further activity is detected, we will move ___ closure.”",
+      "options": [
+        "into to",
+        "toward",
+        "for the",
+        "at"
+      ],
+      "correct": 1,
+      "explanation": "“Move toward closure” describe un avance hacia el cierre sin darlo por hecho.",
+      "translation": "Si no se detecta más actividad, avanzaremos hacia el cierre."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-047",
+      "topic": "Next steps",
+      "question": "Choose the natural request: “Please let us know ___ you would like us to extend the review.”",
+      "options": [
+        "that if",
+        "whether or no",
+        "if",
+        "in case that"
+      ],
+      "correct": 2,
+      "explanation": "“Let us know if” es una fórmula directa y natural para solicitar confirmación.",
+      "translation": "Por favor, indíquenos si desea que ampliemos la revisión."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-048",
+      "topic": "Next steps",
+      "question": "Complete the sentence: “We recommend retaining the relevant logs ___ the investigation is formally closed.”",
+      "options": [
+        "since",
+        "for that",
+        "while after",
+        "until"
+      ],
+      "correct": 3,
+      "explanation": "“Until” fija el final del periodo de conservación recomendado.",
+      "translation": "Recomendamos conservar los registros relevantes hasta que la investigación se cierre formalmente."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-049",
+      "topic": "Customer action",
+      "question": "Choose the clearest request: “Could you please ___ that the user has reset their password?”",
+      "options": [
+        "confirm",
+        "confirm us",
+        "confirm about",
+        "make confirmation"
+      ],
+      "correct": 0,
+      "explanation": "“Confirm” lleva directamente una oración con “that”; no se usa “confirm us”.",
+      "translation": "¿Podría confirmar que el usuario ha restablecido su contraseña?"
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-050",
+      "topic": "Customer action",
+      "question": "Complete the sentence: “We need access to the proxy logs ___ continue the analysis.”",
+      "options": [
+        "for to",
+        "to",
+        "for continuing",
+        "so continue"
+      ],
+      "correct": 1,
+      "explanation": "El infinitivo de finalidad “to continue” expresa por qué se necesitan los registros.",
+      "translation": "Necesitamos acceso a los registros del proxy para continuar el análisis."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-051",
+      "topic": "Customer action",
+      "question": "Choose the natural phrasing: “Please provide the logs in their original format, ___.”",
+      "options": [
+        "if it is possible to you",
+        "when possible it",
+        "if possible",
+        "in possible case"
+      ],
+      "correct": 2,
+      "explanation": "“If possible” añade la condición de manera breve y cortés.",
+      "translation": "Por favor, facilite los registros en su formato original, si es posible."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-052",
+      "topic": "Customer action",
+      "question": "Complete the request: “Could you clarify ___ the server was taken offline?”",
+      "options": [
+        "what time did",
+        "when did",
+        "at which moment was",
+        "when"
+      ],
+      "correct": 3,
+      "explanation": "En una pregunta indirecta no se invierte el sujeto y el verbo: “when the server was...”.",
+      "translation": "¿Podría aclarar cuándo se desconectó el servidor?"
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-053",
+      "topic": "Customer action",
+      "question": "Choose the professional wording: “We would appreciate it if you could ___ the business owner.”",
+      "options": [
+        "notify",
+        "notice to",
+        "advertise",
+        "communicate at"
+      ],
+      "correct": 0,
+      "explanation": "“Notify” significa informar formalmente y lleva objeto directo.",
+      "translation": "Le agradeceríamos que informara al responsable de negocio."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-054",
+      "topic": "Customer action",
+      "question": "Complete the sentence: “No user action is required ___ the password reset already completed.”",
+      "options": [
+        "besides of",
+        "beyond",
+        "apart to",
+        "more than of"
+      ],
+      "correct": 1,
+      "explanation": "“Beyond” introduce de forma concisa la única acción adicional o límite.",
+      "translation": "No se requiere ninguna acción del usuario aparte del restablecimiento de contraseña ya realizado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-055",
+      "topic": "Customer action",
+      "question": "Choose the clearest warning: “Please do not delete the message, as it may be required ___ analysis.”",
+      "options": [
+        "for farther",
+        "in a deeper",
+        "for further",
+        "for continue"
+      ],
+      "correct": 2,
+      "explanation": "“Further analysis” es la expresión correcta para análisis adicional.",
+      "translation": "No elimine el mensaje, ya que podría ser necesario para un análisis adicional."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-056",
+      "topic": "Customer action",
+      "question": "Complete the request: “Please preserve the system ___ its current state.”",
+      "options": [
+        "at",
+        "on",
+        "with",
+        "in"
+      ],
+      "correct": 3,
+      "explanation": "“In its current state” indica que no deben realizarse cambios antes de recoger evidencia.",
+      "translation": "Por favor, conserve el sistema en su estado actual."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-057",
+      "topic": "Risk",
+      "question": "Choose the balanced wording: “The current risk is assessed as moderate ___ the limited scope observed so far.”",
+      "options": [
+        "based on",
+        "based in",
+        "according with",
+        "by basis of"
+      ],
+      "correct": 0,
+      "explanation": "“Based on” introduce la evidencia que sustenta la valoración.",
+      "translation": "El riesgo actual se evalúa como moderado en función del alcance limitado observado hasta ahora."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-058",
+      "topic": "Risk",
+      "question": "Complete the sentence: “We have not identified any immediate risk ___ other systems.”",
+      "options": [
+        "for",
+        "to",
+        "over",
+        "against"
+      ],
+      "correct": 1,
+      "explanation": "“Risk to” es la combinación habitual cuando se habla de sistemas potencialmente expuestos.",
+      "translation": "No hemos identificado ningún riesgo inmediato para otros sistemas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-059",
+      "topic": "Risk",
+      "question": "Choose the natural caveat: “The risk could increase if the credentials were reused ___ other services.”",
+      "options": [
+        "through",
+        "between of",
+        "across",
+        "along"
+      ],
+      "correct": 2,
+      "explanation": "“Across other services” expresa reutilización en múltiples servicios.",
+      "translation": "El riesgo podría aumentar si las credenciales se reutilizaron en otros servicios."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-060",
+      "topic": "Risk",
+      "question": "Complete the update: “At present, we consider the likelihood of data loss to be ___.”",
+      "options": [
+        "short",
+        "minorly",
+        "few",
+        "low"
+      ],
+      "correct": 3,
+      "explanation": "Para probabilidad se usan adjetivos como “low”, no “short” ni “few”.",
+      "translation": "Por el momento, consideramos baja la probabilidad de pérdida de datos."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-061",
+      "topic": "Risk",
+      "question": "Choose the most precise wording: “The business impact remains ___ because the service is operating normally.”",
+      "options": [
+        "limited",
+        "shortened",
+        "few",
+        "contained of"
+      ],
+      "correct": 0,
+      "explanation": "“Limited impact” es una colocación natural para un efecto acotado.",
+      "translation": "El impacto en el negocio sigue siendo limitado porque el servicio funciona con normalidad."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-062",
+      "topic": "Risk",
+      "question": "Complete the sentence: “We are reassessing the risk ___ each new finding.”",
+      "options": [
+        "by",
+        "with",
+        "for",
+        "at"
+      ],
+      "correct": 1,
+      "explanation": "“With each new finding” indica que la evaluación se actualiza conforme avanza la investigación.",
+      "translation": "Estamos reevaluando el riesgo con cada nuevo hallazgo."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-063",
+      "topic": "Risk",
+      "question": "Choose the cautious statement: “We do not currently see evidence of an active threat, but we will continue to ___.”",
+      "options": [
+        "be monitoring it up",
+        "make surveillance",
+        "monitor",
+        "control about"
+      ],
+      "correct": 2,
+      "explanation": "“Continue to monitor” es una fórmula natural y no exagera la certeza.",
+      "translation": "Actualmente no vemos pruebas de una amenaza activa, pero seguiremos monitorizando."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-064",
+      "topic": "Risk",
+      "question": "Complete the update: “The containment action may temporarily ___ access to the application.”",
+      "options": [
+        "interrupt from",
+        "make unavailable of",
+        "cause affect",
+        "disrupt"
+      ],
+      "correct": 3,
+      "explanation": "“Disrupt access” expresa una interrupción operativa posible de forma concisa.",
+      "translation": "La medida de contención puede interrumpir temporalmente el acceso a la aplicación."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-065",
+      "topic": "Timeline",
+      "question": "Choose the natural wording: “The first suspicious event ___ at 09:14 UTC.”",
+      "options": [
+        "occurred",
+        "was happened",
+        "has occur",
+        "made place"
+      ],
+      "correct": 0,
+      "explanation": "“Occurred” es el verbo formal correcto; “happen” no se usa en pasiva.",
+      "translation": "El primer evento sospechoso se produjo a las 09:14 UTC."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-066",
+      "topic": "Timeline",
+      "question": "Complete the sentence: “The account was disabled 12 minutes ___ the alert was raised.”",
+      "options": [
+        "later",
+        "after",
+        "following after",
+        "behind"
+      ],
+      "correct": 1,
+      "explanation": "“After” conecta directamente los dos eventos.",
+      "translation": "La cuenta se deshabilitó 12 minutos después de que se generara la alerta."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-067",
+      "topic": "Timeline",
+      "question": "Choose the clearest update: “We have reconstructed the sequence of events ___ the available logs.”",
+      "options": [
+        "since",
+        "by of",
+        "from",
+        "out"
+      ],
+      "correct": 2,
+      "explanation": "“From the available logs” identifica la fuente usada para reconstruir la cronología.",
+      "translation": "Hemos reconstruido la secuencia de eventos a partir de los registros disponibles."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-068",
+      "topic": "Timeline",
+      "question": "Complete the sentence: “There is a 20-minute gap ___ endpoint telemetry.”",
+      "options": [
+        "on",
+        "at",
+        "among",
+        "in"
+      ],
+      "correct": 3,
+      "explanation": "“A gap in telemetry” es la colocación natural para un periodo sin datos.",
+      "translation": "Hay un intervalo de 20 minutos sin telemetría del endpoint."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-069",
+      "topic": "Timeline",
+      "question": "Choose the precise wording: “The suspicious process started ___ the user logged in.”",
+      "options": [
+        "immediately after",
+        "immediate after",
+        "just posterior to",
+        "following immediately of"
+      ],
+      "correct": 0,
+      "explanation": "“Immediately after” es una locución adverbial correcta y clara.",
+      "translation": "El proceso sospechoso se inició inmediatamente después de que el usuario iniciara sesión."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-070",
+      "topic": "Timeline",
+      "question": "Complete the update: “We are verifying whether the activity continued ___ the endpoint was isolated.”",
+      "options": [
+        "posterior",
+        "after",
+        "since of",
+        "behind"
+      ],
+      "correct": 1,
+      "explanation": "“After” introduce el punto temporal que se quiere comprobar.",
+      "translation": "Estamos verificando si la actividad continuó después de aislar el endpoint."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-071",
+      "topic": "Timeline",
+      "question": "Choose the natural sentence: “The last related event was recorded ___ 10:52 UTC.”",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "correct": 2,
+      "explanation": "Se usa “at” con una hora concreta.",
+      "translation": "El último evento relacionado se registró a las 10:52 UTC."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-072",
+      "topic": "Timeline",
+      "question": "Complete the sentence: “The investigation began ___ receipt of the escalation.”",
+      "options": [
+        "in",
+        "at the",
+        "since the",
+        "upon"
+      ],
+      "correct": 3,
+      "explanation": "“Upon receipt of” es una fórmula formal que significa “al recibir”.",
+      "translation": "La investigación comenzó al recibir el escalado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-073",
+      "topic": "Findings",
+      "question": "Choose the strongest supported wording: “We have confirmed that the account ___ to send two messages.”",
+      "options": [
+        "was used",
+        "used itself",
+        "has using",
+        "was use"
+      ],
+      "correct": 0,
+      "explanation": "La pasiva indica que alguien utilizó la cuenta, sin atribuir aún quién.",
+      "translation": "Hemos confirmado que la cuenta se utilizó para enviar dos mensajes."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-074",
+      "topic": "Findings",
+      "question": "Complete the sentence: “We identified a persistence mechanism ___ a scheduled task.”",
+      "options": [
+        "with the form in",
+        "in the form of",
+        "by form of",
+        "formed as"
+      ],
+      "correct": 1,
+      "explanation": "“In the form of” presenta el tipo concreto de mecanismo observado.",
+      "translation": "Identificamos un mecanismo de persistencia en forma de tarea programada."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-075",
+      "topic": "Findings",
+      "question": "Choose the accurate update: “The scheduled task was created, but there is no evidence that it ever ___.”",
+      "options": [
+        "has ran",
+        "was running once",
+        "ran",
+        "executed itself"
+      ],
+      "correct": 2,
+      "explanation": "El pasado simple “ran” describe si la tarea llegó a ejecutarse.",
+      "translation": "La tarea programada se creó, pero no hay pruebas de que llegara a ejecutarse."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-076",
+      "topic": "Findings",
+      "question": "Complete the sentence: “The domain was registered recently and has ___ reputation data.”",
+      "options": [
+        "few",
+        "a few",
+        "small of",
+        "little"
+      ],
+      "correct": 3,
+      "explanation": "“Data” es incontable, por lo que se usa “little”.",
+      "translation": "El dominio se registró recientemente y tiene pocos datos de reputación."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-077",
+      "topic": "Findings",
+      "question": "Choose the natural wording: “The attachment contained a script ___ to download a second-stage payload.”",
+      "options": [
+        "designed",
+        "intending",
+        "designated for",
+        "designed for to"
+      ],
+      "correct": 0,
+      "explanation": "“Designed to” expresa la finalidad técnica del script.",
+      "translation": "El adjunto contenía un script diseñado para descargar una carga de segunda fase."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-078",
+      "topic": "Findings",
+      "question": "Complete the update: “The review found no signs of data ___.”",
+      "options": [
+        "exfiltrated",
+        "exfiltration",
+        "exfiltrating out",
+        "exit"
+      ],
+      "correct": 1,
+      "explanation": "“Data exfiltration” es el sustantivo técnico adecuado.",
+      "translation": "La revisión no encontró indicios de exfiltración de datos."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-079",
+      "topic": "Findings",
+      "question": "Choose the cautious conclusion: “The activity is most likely related to phishing, ___ on the evidence currently available.”",
+      "options": [
+        "basing",
+        "according",
+        "based",
+        "supported only"
+      ],
+      "correct": 2,
+      "explanation": "“Based on the evidence” deja claro el fundamento y el carácter provisional.",
+      "translation": "Lo más probable es que la actividad esté relacionada con phishing, según las pruebas disponibles actualmente."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-080",
+      "topic": "Findings",
+      "question": "Complete the sentence: “One login attempt was blocked ___ conditional access.”",
+      "options": [
+        "for",
+        "from",
+        "with using",
+        "by"
+      ],
+      "correct": 3,
+      "explanation": "La pasiva usa “by” para introducir el control que bloqueó el intento.",
+      "translation": "Un intento de inicio de sesión fue bloqueado por el acceso condicional."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-081",
+      "topic": "False positives",
+      "question": "Choose the natural update: “The alert appears to be a false positive ___ legitimate administrative activity.”",
+      "options": [
+        "caused by",
+        "caused from",
+        "due for",
+        "because"
+      ],
+      "correct": 0,
+      "explanation": "“Caused by” introduce correctamente el origen de la alerta.",
+      "translation": "La alerta parece ser un falso positivo causado por actividad administrativa legítima."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-082",
+      "topic": "False positives",
+      "question": "Complete the sentence: “We confirmed with the system owner that the change was ___.”",
+      "options": [
+        "authorizing",
+        "authorized",
+        "authorizated",
+        "under authorization by"
+      ],
+      "correct": 1,
+      "explanation": "“Authorized” es el adjetivo correcto para una acción aprobada.",
+      "translation": "Confirmamos con el responsable del sistema que el cambio estaba autorizado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-083",
+      "topic": "False positives",
+      "question": "Choose the clearest wording: “The behavior is unusual but not necessarily ___.”",
+      "options": [
+        "malignly",
+        "with malice",
+        "malicious",
+        "a malware"
+      ],
+      "correct": 2,
+      "explanation": "“Malicious” describe de forma natural actividad potencialmente dañina.",
+      "translation": "El comportamiento es inusual, pero no necesariamente malicioso."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-084",
+      "topic": "False positives",
+      "question": "Complete the update: “We are closing the alert as benign ___ documenting the validation performed.”",
+      "options": [
+        "posterior to",
+        "later of",
+        "behind",
+        "after"
+      ],
+      "correct": 3,
+      "explanation": "“After” conecta la validación y el cierre en el orden correcto.",
+      "translation": "Cerramos la alerta como benigna después de documentar la validación realizada."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-085",
+      "topic": "False positives",
+      "question": "Choose the precise statement: “The executable is unsigned; ___, it is part of the approved software package.”",
+      "options": [
+        "however",
+        "even",
+        "although of",
+        "despite"
+      ],
+      "correct": 0,
+      "explanation": "“However” contrasta dos oraciones independientes y evita tratar la falta de firma como prueba de malware.",
+      "translation": "El ejecutable no está firmado; sin embargo, forma parte del paquete de software aprobado."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-086",
+      "topic": "False positives",
+      "question": "Complete the sentence: “No remediation is required because the activity has been ___ as legitimate.”",
+      "options": [
+        "valorated",
+        "validated",
+        "verified like",
+        "made valid"
+      ],
+      "correct": 1,
+      "explanation": "“Validated as legitimate” comunica que la actividad fue comprobada mediante evidencia.",
+      "translation": "No se requiere remediación porque la actividad se ha validado como legítima."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-087",
+      "topic": "False positives",
+      "question": "Choose the natural phrasing: “We have added context to the detection to reduce similar ___.”",
+      "options": [
+        "falsely positives",
+        "false alarms positives",
+        "false positives",
+        "positive falses"
+      ],
+      "correct": 2,
+      "explanation": "“False positives” es el término establecido en inglés.",
+      "translation": "Hemos añadido contexto a la detección para reducir falsos positivos similares."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-088",
+      "topic": "False positives",
+      "question": "Complete the update: “The alert was triggered ___ a maintenance script running outside its usual window.”",
+      "options": [
+        "for",
+        "because from",
+        "owing",
+        "by"
+      ],
+      "correct": 3,
+      "explanation": "“Triggered by” identifica la causa directa de una alerta.",
+      "translation": "La alerta se activó por un script de mantenimiento ejecutado fuera de su horario habitual."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-089",
+      "topic": "Closure",
+      "question": "Choose the natural conclusion: “We have completed the investigation and found no evidence of ___ compromise.”",
+      "options": [
+        "further",
+        "farther",
+        "more of",
+        "additional of"
+      ],
+      "correct": 0,
+      "explanation": "“Further compromise” se refiere a un compromiso adicional más allá de lo ya evaluado.",
+      "translation": "Hemos completado la investigación y no hemos encontrado pruebas de un compromiso adicional."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-090",
+      "topic": "Closure",
+      "question": "Complete the sentence: “All agreed containment and remediation actions have been ___.”",
+      "options": [
+        "complete",
+        "completed",
+        "completing",
+        "completioned"
+      ],
+      "correct": 1,
+      "explanation": "El present perfect pasivo requiere el participio “completed”.",
+      "translation": "Se han completado todas las medidas de contención y remediación acordadas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-091",
+      "topic": "Closure",
+      "question": "Choose the precise wording: “The incident can be closed, ___ no new related activity is detected.”",
+      "options": [
+        "providing of",
+        "except that if",
+        "provided that",
+        "with condition"
+      ],
+      "correct": 2,
+      "explanation": "“Provided that” introduce una condición formal para el cierre.",
+      "translation": "El incidente puede cerrarse siempre que no se detecte nueva actividad relacionada."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-092",
+      "topic": "Closure",
+      "question": "Complete the update: “We recommend a post-incident review to capture lessons ___.”",
+      "options": [
+        "learnt out",
+        "that learned",
+        "of learning",
+        "learned"
+      ],
+      "correct": 3,
+      "explanation": "“Lessons learned” es la expresión estándar para las conclusiones de mejora tras un incidente.",
+      "translation": "Recomendamos una revisión posterior al incidente para recoger las lecciones aprendidas."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-093",
+      "topic": "Closure",
+      "question": "Choose the natural sentence: “The monitoring period ended without ___ recurrence.”",
+      "options": [
+        "any",
+        "some",
+        "no",
+        "a"
+      ],
+      "correct": 0,
+      "explanation": "“Without any recurrence” es la estructura correcta en una oración negativa.",
+      "translation": "El periodo de monitorización finalizó sin ninguna recurrencia."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-094",
+      "topic": "Closure",
+      "question": "Complete the sentence: “A final report will be shared ___ the outstanding details are confirmed.”",
+      "options": [
+        "one time",
+        "once",
+        "as soon when",
+        "after of"
+      ],
+      "correct": 1,
+      "explanation": "“Once” introduce la condición temporal que debe cumplirse antes de emitir el informe.",
+      "translation": "Se compartirá un informe final cuando se confirmen los detalles pendientes."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-095",
+      "topic": "Closure",
+      "question": "Choose the professional wording: “Please contact us if you have any questions ___ the findings.”",
+      "options": [
+        "respect to",
+        "about of",
+        "regarding",
+        "in relation with"
+      ],
+      "correct": 2,
+      "explanation": "“Regarding” introduce de forma formal y natural el tema de las preguntas.",
+      "translation": "Póngase en contacto con nosotros si tiene alguna pregunta sobre los hallazgos."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-096",
+      "topic": "Closure",
+      "question": "Complete the final update: “We will retain the case records in accordance ___ the applicable policy.”",
+      "options": [
+        "to",
+        "by",
+        "of",
+        "with"
+      ],
+      "correct": 3,
+      "explanation": "La expresión fija es “in accordance with”.",
+      "translation": "Conservaremos los registros del caso de acuerdo con la política aplicable."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-097",
+      "topic": "Executive update",
+      "question": "Choose the clearest summary: “The incident was contained quickly and caused ___ operational impact.”",
+      "options": [
+        "minimal",
+        "minimumly",
+        "few",
+        "short"
+      ],
+      "correct": 0,
+      "explanation": "“Minimal operational impact” es una colocación natural en un resumen ejecutivo.",
+      "translation": "El incidente se contuvo rápidamente y causó un impacto operativo mínimo."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-098",
+      "topic": "Executive update",
+      "question": "Complete the sentence: “There is no indication that customer data was ___.”",
+      "options": [
+        "access",
+        "accessed",
+        "accessing",
+        "under access"
+      ],
+      "correct": 1,
+      "explanation": "La pasiva “was accessed” describe correctamente una posible acción sobre los datos.",
+      "translation": "No hay indicios de que se accediera a datos de clientes."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-099",
+      "topic": "Executive update",
+      "question": "Choose the balanced message: “The root cause has been identified, and corrective actions are ___.”",
+      "options": [
+        "on progress",
+        "in course of",
+        "in progress",
+        "being progressed"
+      ],
+      "correct": 2,
+      "explanation": "“In progress” es la expresión idiomática para acciones aún en ejecución.",
+      "translation": "Se ha identificado la causa raíz y las acciones correctivas están en curso."
+    },
+    {
+      "id": "ne-33-incident-response-updates-natural-english-100",
+      "topic": "Executive update",
+      "question": "Complete the sentence: “The service remained available ___ the incident.”",
+      "options": [
+        "during all of",
+        "over all",
+        "along of",
+        "throughout"
+      ],
+      "correct": 3,
+      "explanation": "“Throughout” indica continuidad durante todo el periodo.",
+      "translation": "El servicio permaneció disponible durante todo el incidente."
+    }
+  ],
+  "category": "natural"
+}

@@ -1,0 +1,1408 @@
+{
+  "name": "35 · Explaining investigations · Natural English",
+  "description": "Natural English for explaining how an investigation reached its conclusions: evidence, hypotheses, timelines, limitations, compromise, attribution, root cause and recommendations.",
+  "version": 2,
+  "questions": [
+    {
+      "id": "ne-35-explaining-investigations-natural-english-001",
+      "topic": "Evidence and inference",
+      "question": "Choose the clearest distinction: “The logs confirm the login, but they do not ___ who was behind it.”",
+      "options": [
+        "establish",
+        "confirm us of",
+        "make certain about",
+        "prove us"
+      ],
+      "correct": 0,
+      "explanation": "“Establish who” expresa que la identidad del actor no puede deducirse solo a partir del evento.",
+      "translation": "Los registros confirman el inicio de sesión, pero no determinan quién estaba detrás."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-002",
+      "topic": "Evidence and inference",
+      "question": "Complete the sentence: “This is an observation rather ___ a conclusion.”",
+      "options": [
+        "that",
+        "than",
+        "instead",
+        "against"
+      ],
+      "correct": 1,
+      "explanation": "La estructura comparativa fija es “rather than”.",
+      "translation": "Esto es una observación más que una conclusión."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-003",
+      "topic": "Evidence and inference",
+      "question": "Choose the natural wording: “We can infer intent only if the surrounding evidence ___ it.”",
+      "options": [
+        "supports to",
+        "is supporting about",
+        "supports",
+        "sustains to"
+      ],
+      "correct": 2,
+      "explanation": "“Evidence supports an inference” es la construcción correcta, sin preposición.",
+      "translation": "Solo podemos inferir la intención si las pruebas del contexto la respaldan."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-004",
+      "topic": "Evidence and inference",
+      "question": "Complete the explanation: “The alert tells us what was detected, ___ why it happened.”",
+      "options": [
+        "but no",
+        "instead of",
+        "neither",
+        "not"
+      ],
+      "correct": 3,
+      "explanation": "La oposición concisa “what..., not why...” separa observación y explicación.",
+      "translation": "La alerta nos indica qué se detectó, no por qué ocurrió."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-005",
+      "topic": "Evidence and inference",
+      "question": "Choose the cautious phrase: “This finding is ___ of persistence, but it is not conclusive.”",
+      "options": [
+        "indicative",
+        "indicating us",
+        "an indication sure",
+        "indicator to"
+      ],
+      "correct": 0,
+      "explanation": "“Indicative of” significa que algo apunta a una explicación sin demostrarla por completo.",
+      "translation": "Este hallazgo apunta a persistencia, pero no es concluyente."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-006",
+      "topic": "Evidence and inference",
+      "question": "Complete the sentence: “The evidence allows us to say that the file ran, but not that it ___ damage.”",
+      "options": [
+        "made",
+        "caused",
+        "has cause",
+        "produced to"
+      ],
+      "correct": 1,
+      "explanation": "“Cause damage” es la colocación natural; “damage” no necesita artículo aquí.",
+      "translation": "Las pruebas nos permiten afirmar que el archivo se ejecutó, pero no que causara daños."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-007",
+      "topic": "Evidence and inference",
+      "question": "Choose the precise wording: “We observed the same user agent, which ___ a link between the sessions.”",
+      "options": [
+        "certifies",
+        "assures",
+        "suggests",
+        "is proving"
+      ],
+      "correct": 2,
+      "explanation": "“Suggests” mantiene la conclusión en el nivel de hipótesis.",
+      "translation": "Observamos el mismo agente de usuario, lo que sugiere una relación entre las sesiones."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-008",
+      "topic": "Evidence and inference",
+      "question": "Complete the sentence: “Correlation does not, ___ itself, prove causation.”",
+      "options": [
+        "for",
+        "on",
+        "with",
+        "by"
+      ],
+      "correct": 3,
+      "explanation": "La expresión fija es “by itself”, equivalente a “por sí sola”.",
+      "translation": "La correlación no demuestra por sí sola la causalidad."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-009",
+      "topic": "Evidence and inference",
+      "question": "Choose the natural explanation: “We are separating confirmed facts ___ working assumptions.”",
+      "options": [
+        "from",
+        "of",
+        "against",
+        "between"
+      ],
+      "correct": 0,
+      "explanation": "“Separate X from Y” distingue claramente dos categorías.",
+      "translation": "Estamos separando los hechos confirmados de las hipótesis de trabajo."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-010",
+      "topic": "Evidence and inference",
+      "question": "Complete the sentence: “The conclusion is based on multiple sources, not a ___ event.”",
+      "options": [
+        "lonely",
+        "single",
+        "unique only",
+        "one sole of"
+      ],
+      "correct": 1,
+      "explanation": "“Single event” indica un único elemento de evidencia de forma natural.",
+      "translation": "La conclusión se basa en varias fuentes, no en un único evento."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-011",
+      "topic": "Describing sources",
+      "question": "Choose the natural wording: “According ___ the firewall logs, the connection was blocked.”",
+      "options": [
+        "with",
+        "by",
+        "to",
+        "as"
+      ],
+      "correct": 2,
+      "explanation": "La expresión fija es “according to”.",
+      "translation": "Según los registros del firewall, la conexión fue bloqueada."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-012",
+      "topic": "Describing sources",
+      "question": "Complete the sentence: “The endpoint telemetry provides visibility ___ process execution.”",
+      "options": [
+        "in",
+        "about of",
+        "toward",
+        "into"
+      ],
+      "correct": 3,
+      "explanation": "“Visibility into” es la colocación habitual para describir cobertura de datos.",
+      "translation": "La telemetría del endpoint proporciona visibilidad sobre la ejecución de procesos."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-013",
+      "topic": "Describing sources",
+      "question": "Choose the clearest phrase: “We cross-checked the timestamp ___ the identity provider logs.”",
+      "options": [
+        "against",
+        "with comparing to",
+        "versus of",
+        "on"
+      ],
+      "correct": 0,
+      "explanation": "“Cross-check against” indica que un dato se verificó con una fuente independiente.",
+      "translation": "Contrastamos la marca temporal con los registros del proveedor de identidad."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-014",
+      "topic": "Describing sources",
+      "question": "Complete the sentence: “This field is populated ___ the email gateway.”",
+      "options": [
+        "from to",
+        "by",
+        "through of",
+        "for"
+      ],
+      "correct": 1,
+      "explanation": "En pasiva, “by” introduce el sistema que genera el campo.",
+      "translation": "Este campo lo rellena la pasarela de correo."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-015",
+      "topic": "Describing sources",
+      "question": "Choose the precise wording: “The DNS data came from a third-party ___.”",
+      "options": [
+        "provision",
+        "supplier of datas",
+        "provider",
+        "providing source"
+      ],
+      "correct": 2,
+      "explanation": "“Third-party provider” es el término natural para una fuente externa de servicio o datos.",
+      "translation": "Los datos DNS procedían de un proveedor externo."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-016",
+      "topic": "Describing sources",
+      "question": "Complete the sentence: “We used the raw event rather than the normalized ___.”",
+      "options": [
+        "registry",
+        "evidence register",
+        "registering",
+        "record"
+      ],
+      "correct": 3,
+      "explanation": "“Normalized record” describe el evento transformado por la plataforma.",
+      "translation": "Utilizamos el evento sin procesar en lugar del registro normalizado."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-017",
+      "topic": "Describing sources",
+      "question": "Choose the natural explanation: “The packet capture gives us a more ___ view of the traffic.”",
+      "options": [
+        "granular",
+        "granulated",
+        "detailedly",
+        "fine-grainedly"
+      ],
+      "correct": 0,
+      "explanation": "“Granular view” es una colocación técnica habitual para mayor nivel de detalle.",
+      "translation": "La captura de paquetes nos ofrece una visión más detallada del tráfico."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-018",
+      "topic": "Describing sources",
+      "question": "Complete the sentence: “We retained the original logs to preserve their ___.”",
+      "options": [
+        "integrality",
+        "integrity",
+        "whole state",
+        "integratedness"
+      ],
+      "correct": 1,
+      "explanation": "“Preserve integrity” significa mantener los datos sin alteraciones verificables.",
+      "translation": "Conservamos los registros originales para preservar su integridad."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-019",
+      "topic": "Data quality",
+      "question": "Choose the clearest limitation: “There is a gap ___ the telemetry between 02:10 and 02:35.”",
+      "options": [
+        "on",
+        "of",
+        "in",
+        "among"
+      ],
+      "correct": 2,
+      "explanation": "“A gap in the telemetry” es la expresión natural para un intervalo sin datos.",
+      "translation": "Hay un vacío en la telemetría entre las 02:10 y las 02:35."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-020",
+      "topic": "Data quality",
+      "question": "Complete the sentence: “Because logging was disabled, we cannot account ___ every process.”",
+      "options": [
+        "of",
+        "about",
+        "with",
+        "for"
+      ],
+      "correct": 3,
+      "explanation": "“Account for” significa explicar o verificar la presencia de algo.",
+      "translation": "Como el registro estaba deshabilitado, no podemos dar cuenta de todos los procesos."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-021",
+      "topic": "Data quality",
+      "question": "Choose the precise wording: “The timestamp may be ___ by up to two minutes.”",
+      "options": [
+        "off",
+        "out",
+        "wronged",
+        "displaced of"
+      ],
+      "correct": 0,
+      "explanation": "“Be off by” indica una desviación aproximada en una medida.",
+      "translation": "La marca temporal puede tener una desviación de hasta dos minutos."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-022",
+      "topic": "Data quality",
+      "question": "Complete the sentence: “The host clock was not synchronized, so we ___ the timeline.”",
+      "options": [
+        "fit",
+        "adjusted",
+        "corrected of",
+        "made adjust to"
+      ],
+      "correct": 1,
+      "explanation": "“Adjusted the timeline” comunica que se compensó el desfase horario.",
+      "translation": "El reloj del equipo no estaba sincronizado, por lo que ajustamos la cronología."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-023",
+      "topic": "Data quality",
+      "question": "Choose the natural explanation: “The logs are incomplete, but they are still ___ for identifying the initial access.”",
+      "options": [
+        "usable to",
+        "of use for to",
+        "useful",
+        "serving"
+      ],
+      "correct": 2,
+      "explanation": "“Useful for” va seguido de gerundio y expresa una utilidad limitada pero real.",
+      "translation": "Los registros están incompletos, pero siguen siendo útiles para identificar el acceso inicial."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-024",
+      "topic": "Data quality",
+      "question": "Complete the sentence: “We cannot exclude activity that fell ___ the retention period.”",
+      "options": [
+        "out from",
+        "beyond of",
+        "external to of",
+        "outside"
+      ],
+      "correct": 3,
+      "explanation": "“Outside the retention period” indica que los datos ya no estaban disponibles.",
+      "translation": "No podemos excluir actividad que quedara fuera del periodo de retención."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-025",
+      "topic": "Data quality",
+      "question": "Choose the accurate wording: “The sensor was running, but it was not ___ all command-line arguments.”",
+      "options": [
+        "capturing",
+        "catching up",
+        "registering of",
+        "taking"
+      ],
+      "correct": 0,
+      "explanation": "“Capture arguments” es el verbo técnico natural para datos recogidos por un sensor.",
+      "translation": "El sensor estaba activo, pero no capturaba todos los argumentos de la línea de comandos."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-026",
+      "topic": "Data quality",
+      "question": "Complete the sentence: “This source should be treated with ___ because its timestamps are inconsistent.”",
+      "options": [
+        "cautious",
+        "caution",
+        "carefully",
+        "warning"
+      ],
+      "correct": 1,
+      "explanation": "La expresión fija es “treat with caution”.",
+      "translation": "Esta fuente debe tratarse con cautela porque sus marcas temporales son incoherentes."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-027",
+      "topic": "Building a timeline",
+      "question": "Choose the natural phrase: “We ___ the investigation timeline from four log sources.”",
+      "options": [
+        "rebuilt again",
+        "made reconstruction of",
+        "reconstructed",
+        "composed back"
+      ],
+      "correct": 2,
+      "explanation": "“Reconstructed the timeline” describe el proceso analítico estándar.",
+      "translation": "Reconstruimos la cronología de la investigación a partir de cuatro fuentes de registros."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-028",
+      "topic": "Building a timeline",
+      "question": "Complete the sentence: “The email was delivered at 10:02, ___ by a login at 10:07.”",
+      "options": [
+        "following it",
+        "and after followed",
+        "being follow",
+        "followed"
+      ],
+      "correct": 3,
+      "explanation": "“Followed by” presenta el siguiente evento en una secuencia.",
+      "translation": "El correo se entregó a las 10:02, seguido de un inicio de sesión a las 10:07."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-029",
+      "topic": "Building a timeline",
+      "question": "Choose the clearest wording: “The two events occurred ___ five seconds of each other.”",
+      "options": [
+        "within",
+        "inside",
+        "under the time of",
+        "among"
+      ],
+      "correct": 0,
+      "explanation": "“Within five seconds of each other” expresa proximidad temporal.",
+      "translation": "Los dos eventos ocurrieron con menos de cinco segundos de diferencia."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-030",
+      "topic": "Building a timeline",
+      "question": "Complete the sentence: “We placed the process creation ___ the network connection in the sequence.”",
+      "options": [
+        "in front of time",
+        "before",
+        "previous than",
+        "formerly to"
+      ],
+      "correct": 1,
+      "explanation": "“Before” compara directamente el orden de dos eventos.",
+      "translation": "Situamos la creación del proceso antes de la conexión de red en la secuencia."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-031",
+      "topic": "Building a timeline",
+      "question": "Choose the natural explanation: “The order of events is based on normalized UTC ___.”",
+      "options": [
+        "time stamps hours",
+        "timing marks",
+        "timestamps",
+        "date registers"
+      ],
+      "correct": 2,
+      "explanation": "“Timestamps” es el término técnico establecido.",
+      "translation": "El orden de los eventos se basa en marcas temporales normalizadas a UTC."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-032",
+      "topic": "Building a timeline",
+      "question": "Complete the sentence: “We found no related activity in the 24 hours ___ the alert.”",
+      "options": [
+        "before of",
+        "previously to",
+        "that precede",
+        "preceding"
+      ],
+      "correct": 3,
+      "explanation": "“Preceding the alert” es una forma formal y concisa de decir “anteriores a”.",
+      "translation": "No encontramos actividad relacionada en las 24 horas anteriores a la alerta."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-033",
+      "topic": "Building a timeline",
+      "question": "Choose the precise phrase: “The session remained active ___ the password reset.”",
+      "options": [
+        "until",
+        "by",
+        "while",
+        "through to"
+      ],
+      "correct": 0,
+      "explanation": "“Until” indica el momento exacto en que terminó la sesión.",
+      "translation": "La sesión permaneció activa hasta el restablecimiento de la contraseña."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-034",
+      "topic": "Building a timeline",
+      "question": "Complete the sentence: “The next recorded event did not occur ___ 11:40 UTC.”",
+      "options": [
+        "by",
+        "until",
+        "since",
+        "at after"
+      ],
+      "correct": 1,
+      "explanation": "“Did not occur until” destaca que hubo un intervalo sin eventos antes de esa hora.",
+      "translation": "El siguiente evento registrado no se produjo hasta las 11:40 UTC."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-035",
+      "topic": "Explaining hypotheses",
+      "question": "Choose the natural wording: “Our working ___ is that the credentials were obtained through phishing.”",
+      "options": [
+        "hypotheses",
+        "supposition work",
+        "hypothesis",
+        "theory proved"
+      ],
+      "correct": 2,
+      "explanation": "“Working hypothesis” es una explicación provisional que guía el análisis.",
+      "translation": "Nuestra hipótesis de trabajo es que las credenciales se obtuvieron mediante phishing."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-036",
+      "topic": "Explaining hypotheses",
+      "question": "Complete the sentence: “We are testing this hypothesis ___ the available evidence.”",
+      "options": [
+        "with to",
+        "on",
+        "by compare",
+        "against"
+      ],
+      "correct": 3,
+      "explanation": "“Test a hypothesis against evidence” es la colocación habitual.",
+      "translation": "Estamos contrastando esta hipótesis con las pruebas disponibles."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-037",
+      "topic": "Explaining hypotheses",
+      "question": "Choose the cautious phrase: “One plausible ___ is that the login came from a managed proxy.”",
+      "options": [
+        "explanation",
+        "explication",
+        "explaining",
+        "cause sure"
+      ],
+      "correct": 0,
+      "explanation": "“Plausible explanation” presenta una posibilidad razonable sin confirmarla.",
+      "translation": "Una explicación plausible es que el inicio de sesión procediera de un proxy gestionado."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-038",
+      "topic": "Explaining hypotheses",
+      "question": "Complete the sentence: “This scenario would explain the IP address, but it would not account ___ the device mismatch.”",
+      "options": [
+        "about",
+        "for",
+        "of",
+        "to"
+      ],
+      "correct": 1,
+      "explanation": "“Account for” significa explicar un hecho dentro de una hipótesis.",
+      "translation": "Este escenario explicaría la dirección IP, pero no la discrepancia del dispositivo."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-039",
+      "topic": "Explaining hypotheses",
+      "question": "Choose the natural wording: “We considered malware execution but found little evidence to ___ it.”",
+      "options": [
+        "support to",
+        "sustain about",
+        "support",
+        "hold up of"
+      ],
+      "correct": 2,
+      "explanation": "“Support a hypothesis” no lleva preposición.",
+      "translation": "Consideramos la ejecución de malware, pero encontramos pocas pruebas que la respaldaran."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-040",
+      "topic": "Explaining hypotheses",
+      "question": "Complete the sentence: “The credential-sharing explanation is less ___ given the user’s statement.”",
+      "options": [
+        "probably",
+        "likelihood",
+        "possible to be",
+        "likely"
+      ],
+      "correct": 3,
+      "explanation": "“Less likely” compara la probabilidad de una hipótesis.",
+      "translation": "La explicación del uso compartido de credenciales es menos probable dada la declaración del usuario."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-041",
+      "topic": "Explaining hypotheses",
+      "question": "Choose the precise phrase: “We are keeping both possibilities ___ until the browser history is reviewed.”",
+      "options": [
+        "open",
+        "opened up",
+        "in open state",
+        "active opened"
+      ],
+      "correct": 0,
+      "explanation": "“Keep possibilities open” evita cerrar prematuramente líneas de investigación.",
+      "translation": "Mantenemos abiertas ambas posibilidades hasta revisar el historial del navegador."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-042",
+      "topic": "Explaining hypotheses",
+      "question": "Complete the sentence: “If this assumption is wrong, the timeline will need to be ___.”",
+      "options": [
+        "revalorated",
+        "reassessed",
+        "assessed back",
+        "made assessment again"
+      ],
+      "correct": 1,
+      "explanation": "“Reassessed” significa evaluar de nuevo a la luz de información distinta.",
+      "translation": "Si esta suposición es incorrecta, habrá que reevaluar la cronología."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-043",
+      "topic": "Explaining compromise",
+      "question": "Choose the precise distinction: “The host was affected, but we have not confirmed that it was ___.”",
+      "options": [
+        "compromise",
+        "under compromising",
+        "compromised",
+        "malwared"
+      ],
+      "correct": 2,
+      "explanation": "“Compromised” implica pérdida de seguridad confirmada; “affected” puede abarcar un impacto más amplio.",
+      "translation": "El equipo se vio afectado, pero no hemos confirmado que estuviera comprometido."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-044",
+      "topic": "Explaining compromise",
+      "question": "Complete the sentence: “A successful login does not necessarily mean the account was ___.”",
+      "options": [
+        "taken up",
+        "overtaken by",
+        "taking over",
+        "taken over"
+      ],
+      "correct": 3,
+      "explanation": "“Account takeover” o “taken over” describe que un tercero obtuvo control de la cuenta.",
+      "translation": "Un inicio de sesión correcto no significa necesariamente que un tercero tomara el control de la cuenta."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-045",
+      "topic": "Explaining compromise",
+      "question": "Choose the natural wording: “The device is potentially impacted and should be treated as ___.”",
+      "options": [
+        "untrusted",
+        "not trust",
+        "with distrust",
+        "untrustful"
+      ],
+      "correct": 0,
+      "explanation": "“Untrusted” es el adjetivo técnico natural para un dispositivo que no debe considerarse seguro.",
+      "translation": "El dispositivo está potencialmente afectado y debe tratarse como no confiable."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-046",
+      "topic": "Explaining compromise",
+      "question": "Complete the explanation: “Exposure means the system was at risk; compromise means the risk was ___.”",
+      "options": [
+        "made real itself",
+        "realized",
+        "happened sure",
+        "materializing it"
+      ],
+      "correct": 1,
+      "explanation": "“Risk was realized” significa que el riesgo potencial llegó a materializarse.",
+      "translation": "Exposición significa que el sistema estuvo en riesgo; compromiso significa que el riesgo se materializó."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-047",
+      "topic": "Explaining compromise",
+      "question": "Choose the precise phrase: “We found evidence of attempted access, but no evidence of a successful ___.”",
+      "options": [
+        "breaching",
+        "break in succeed",
+        "breach",
+        "violation made"
+      ],
+      "correct": 2,
+      "explanation": "“Successful breach” distingue intento de acceso y acceso conseguido.",
+      "translation": "Encontramos pruebas de un intento de acceso, pero no de una intrusión exitosa."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-048",
+      "topic": "Explaining compromise",
+      "question": "Complete the sentence: “The mailbox was accessed without authorization, so we consider it ___.”",
+      "options": [
+        "affected possibly",
+        "under suspect",
+        "compromising",
+        "compromised"
+      ],
+      "correct": 3,
+      "explanation": "El acceso no autorizado confirmado justifica describir el buzón como “compromised”.",
+      "translation": "Se accedió al buzón sin autorización, por lo que lo consideramos comprometido."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-049",
+      "topic": "Explaining compromise",
+      "question": "Choose the cautious wording: “Three systems may have been ___, but only one shows confirmed malicious activity.”",
+      "options": [
+        "impacted",
+        "compromised surely",
+        "breached of",
+        "damaged into"
+      ],
+      "correct": 0,
+      "explanation": "“Impacted” mantiene un alcance provisional y no afirma un compromiso en los tres sistemas.",
+      "translation": "Tres sistemas podrían haberse visto afectados, pero solo uno muestra actividad maliciosa confirmada."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-050",
+      "topic": "Explaining compromise",
+      "question": "Complete the sentence: “We use ‘in scope’ to describe systems that require review, not systems that are ___ compromised.”",
+      "options": [
+        "necessary",
+        "necessarily",
+        "of necessity",
+        "necessitated"
+      ],
+      "correct": 1,
+      "explanation": "“Not necessarily” evita equiparar inclusión en el alcance con compromiso.",
+      "translation": "Usamos «incluido en el alcance» para describir sistemas que requieren revisión, no sistemas necesariamente comprometidos."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-051",
+      "topic": "Malware analysis",
+      "question": "Choose the natural explanation: “The file is ___ because it downloads and executes another payload.”",
+      "options": [
+        "malware one",
+        "with maliciousness",
+        "malicious",
+        "malign"
+      ],
+      "correct": 2,
+      "explanation": "“Malicious” describe de forma directa el comportamiento dañino observado.",
+      "translation": "El archivo es malicioso porque descarga y ejecuta otra carga."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-052",
+      "topic": "Malware analysis",
+      "question": "Complete the sentence: “The sample attempts to ___ security tools before running.”",
+      "options": [
+        "disable to",
+        "make disabled of",
+        "turn disabled",
+        "disable"
+      ],
+      "correct": 3,
+      "explanation": "“Disable security tools” es una construcción transitiva directa.",
+      "translation": "La muestra intenta deshabilitar las herramientas de seguridad antes de ejecutarse."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-053",
+      "topic": "Malware analysis",
+      "question": "Choose the precise wording: “The binary is packed, which makes static analysis more ___.”",
+      "options": [
+        "difficult",
+        "difficultly",
+        "with difficulty",
+        "hardly"
+      ],
+      "correct": 0,
+      "explanation": "Después de “make ... more” se usa el adjetivo “difficult”.",
+      "translation": "El binario está empaquetado, lo que dificulta el análisis estático."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-054",
+      "topic": "Malware analysis",
+      "question": "Complete the sentence: “We observed the sample ___ a PowerShell child process.”",
+      "options": [
+        "spawned to",
+        "spawn",
+        "spawning of",
+        "to spawned"
+      ],
+      "correct": 1,
+      "explanation": "Después de “observed the sample”, puede usarse el infinitivo sin “to” para una acción completa: “spawn”.",
+      "translation": "Observamos que la muestra generó un proceso hijo de PowerShell."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-055",
+      "topic": "Malware analysis",
+      "question": "Choose the natural phrase: “The behavior is consistent ___ an information stealer.”",
+      "options": [
+        "to",
+        "of",
+        "with",
+        "as"
+      ],
+      "correct": 2,
+      "explanation": "La expresión fija es “consistent with”.",
+      "translation": "El comportamiento es compatible con un ladrón de información."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-056",
+      "topic": "Malware analysis",
+      "question": "Complete the sentence: “The sample reached out to a domain that had been registered two days ___.”",
+      "options": [
+        "before ago",
+        "previously before",
+        "in advance ago",
+        "earlier"
+      ],
+      "correct": 3,
+      "explanation": "“Two days earlier” sitúa el registro antes del evento narrado.",
+      "translation": "La muestra se conectó a un dominio registrado dos días antes."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-057",
+      "topic": "Malware analysis",
+      "question": "Choose the cautious wording: “The detection name is generic and does not identify a specific malware ___.”",
+      "options": [
+        "family",
+        "familiar",
+        "lineage sure",
+        "brand type"
+      ],
+      "correct": 0,
+      "explanation": "“Malware family” es el término técnico para un conjunto relacionado de muestras.",
+      "translation": "El nombre de la detección es genérico y no identifica una familia de malware concreta."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-058",
+      "topic": "Malware analysis",
+      "question": "Complete the sentence: “We have not yet determined the sample’s full ___.”",
+      "options": [
+        "capacities of act",
+        "capabilities",
+        "functionalities all",
+        "power"
+      ],
+      "correct": 1,
+      "explanation": "“Capabilities” describe las acciones que una muestra puede realizar.",
+      "translation": "Todavía no hemos determinado todas las capacidades de la muestra."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-059",
+      "topic": "Identity investigation",
+      "question": "Choose the natural wording: “The sign-in came ___ a location not previously associated with the user.”",
+      "options": [
+        "of",
+        "in",
+        "from",
+        "by"
+      ],
+      "correct": 2,
+      "explanation": "“Come from a location” identifica el origen del inicio de sesión.",
+      "translation": "El inicio de sesión procedía de una ubicación no asociada anteriormente con el usuario."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-060",
+      "topic": "Identity investigation",
+      "question": "Complete the sentence: “MFA was satisfied ___ a previously registered device.”",
+      "options": [
+        "by use",
+        "with using of",
+        "through use from",
+        "using"
+      ],
+      "correct": 3,
+      "explanation": "“Using a device” explica de manera natural el medio empleado.",
+      "translation": "La MFA se completó utilizando un dispositivo registrado anteriormente."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-061",
+      "topic": "Identity investigation",
+      "question": "Choose the precise phrase: “The attacker may have reused an existing session ___.”",
+      "options": [
+        "token",
+        "sheet",
+        "credential object",
+        "sign"
+      ],
+      "correct": 0,
+      "explanation": "“Session token” es el término técnico correcto.",
+      "translation": "El atacante podría haber reutilizado un token de sesión existente."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-062",
+      "topic": "Identity investigation",
+      "question": "Complete the sentence: “We revoked all active sessions to force fresh ___.”",
+      "options": [
+        "authenticate",
+        "authentication",
+        "authenticating in",
+        "authentification"
+      ],
+      "correct": 1,
+      "explanation": "“Fresh authentication” significa que el usuario debe autenticarse de nuevo.",
+      "translation": "Revocamos todas las sesiones activas para forzar una nueva autenticación."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-063",
+      "topic": "Identity investigation",
+      "question": "Choose the natural explanation: “The impossible-travel alert was caused by two IPs resolving to different ___.”",
+      "options": [
+        "localizations",
+        "places of geo",
+        "locations",
+        "location points"
+      ],
+      "correct": 2,
+      "explanation": "“Different locations” describe el resultado de geolocalización de forma natural.",
+      "translation": "La alerta de viaje imposible se debió a dos IP geolocalizadas en ubicaciones distintas."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-064",
+      "topic": "Identity investigation",
+      "question": "Complete the sentence: “The user denied ___ the second login.”",
+      "options": [
+        "to make",
+        "having make",
+        "make of",
+        "making"
+      ],
+      "correct": 3,
+      "explanation": "Después de “deny” se usa gerundio: “denied making”.",
+      "translation": "El usuario negó haber realizado el segundo inicio de sesión."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-065",
+      "topic": "Identity investigation",
+      "question": "Choose the cautious wording: “Atypical travel is a risk signal, not proof ___ account compromise.”",
+      "options": [
+        "of",
+        "for",
+        "about",
+        "that of"
+      ],
+      "correct": 0,
+      "explanation": "La construcción correcta es “proof of”.",
+      "translation": "El viaje atípico es una señal de riesgo, no una prueba de compromiso de la cuenta."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-066",
+      "topic": "Identity investigation",
+      "question": "Complete the sentence: “We are checking whether the IP belongs ___ the company VPN.”",
+      "options": [
+        "in",
+        "to",
+        "with",
+        "from"
+      ],
+      "correct": 1,
+      "explanation": "La expresión fija es “belong to”.",
+      "translation": "Estamos comprobando si la IP pertenece a la VPN de la empresa."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-067",
+      "topic": "Network investigation",
+      "question": "Choose the natural phrase: “The host initiated an outbound connection ___ TCP port 443.”",
+      "options": [
+        "by",
+        "in",
+        "over",
+        "through to"
+      ],
+      "correct": 2,
+      "explanation": "“Over TCP port 443” describe el protocolo o canal usado.",
+      "translation": "El equipo inició una conexión saliente a través del puerto TCP 443."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-068",
+      "topic": "Network investigation",
+      "question": "Complete the sentence: “The firewall allowed the traffic because it matched an existing ___.”",
+      "options": [
+        "norm",
+        "ruling",
+        "policy line one",
+        "rule"
+      ],
+      "correct": 3,
+      "explanation": "“Firewall rule” es el término técnico habitual.",
+      "translation": "El firewall permitió el tráfico porque coincidía con una regla existente."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-069",
+      "topic": "Network investigation",
+      "question": "Choose the precise wording: “The volume was small and did not resemble bulk data ___.”",
+      "options": [
+        "transfer",
+        "transference",
+        "moving out",
+        "transporting"
+      ],
+      "correct": 0,
+      "explanation": "“Data transfer” es el sustantivo técnico natural.",
+      "translation": "El volumen era pequeño y no se parecía a una transferencia masiva de datos."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-070",
+      "topic": "Network investigation",
+      "question": "Complete the sentence: “We saw repeated connections at regular ___.”",
+      "options": [
+        "spaces of time",
+        "intervals",
+        "intermittences",
+        "periodical times"
+      ],
+      "correct": 1,
+      "explanation": "“At regular intervals” es la expresión fija para periodicidad.",
+      "translation": "Observamos conexiones repetidas a intervalos regulares."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-071",
+      "topic": "Network investigation",
+      "question": "Choose the cautious explanation: “This pattern could indicate beaconing, although legitimate software can behave ___.”",
+      "options": [
+        "similar",
+        "in similarity",
+        "similarly",
+        "the same similar"
+      ],
+      "correct": 2,
+      "explanation": "Se necesita el adverbio “similarly” para describir cómo se comporta el software.",
+      "translation": "Este patrón podría indicar beaconing, aunque el software legítimo puede comportarse de forma similar."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-072",
+      "topic": "Network investigation",
+      "question": "Complete the sentence: “No inbound connection was observed during the period ___ review.”",
+      "options": [
+        "in",
+        "on",
+        "of being",
+        "under"
+      ],
+      "correct": 3,
+      "explanation": "“Under review” indica el periodo que se está analizando.",
+      "translation": "No se observó ninguna conexión entrante durante el periodo analizado."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-073",
+      "topic": "Network investigation",
+      "question": "Choose the natural phrase: “The destination IP is shared by many unrelated ___.”",
+      "options": [
+        "services",
+        "service ones",
+        "servicings",
+        "service providers all"
+      ],
+      "correct": 0,
+      "explanation": "“Unrelated services” explica por qué una IP compartida no basta para atribuir actividad.",
+      "translation": "Muchos servicios no relacionados comparten la dirección IP de destino."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-074",
+      "topic": "Network investigation",
+      "question": "Complete the sentence: “We need packet-level data to determine what was sent ___ the connection.”",
+      "options": [
+        "on top of",
+        "over",
+        "by inside",
+        "across of"
+      ],
+      "correct": 1,
+      "explanation": "“Sent over the connection” describe datos transmitidos a través de un canal.",
+      "translation": "Necesitamos datos a nivel de paquete para determinar qué se envió a través de la conexión."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-075",
+      "topic": "Attribution",
+      "question": "Choose the responsible wording: “The infrastructure overlaps with previous campaigns, but attribution remains ___.”",
+      "options": [
+        "unsecured",
+        "doubtful of actor",
+        "uncertain",
+        "not sure itself"
+      ],
+      "correct": 2,
+      "explanation": "“Attribution remains uncertain” evita una conclusión no sustentada.",
+      "translation": "La infraestructura coincide parcialmente con campañas anteriores, pero la atribución sigue siendo incierta."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-076",
+      "topic": "Attribution",
+      "question": "Complete the sentence: “A shared tool is not enough to link the activity ___ a specific group.”",
+      "options": [
+        "with",
+        "at",
+        "for",
+        "to"
+      ],
+      "correct": 3,
+      "explanation": "“Link activity to a group” es la construcción correcta.",
+      "translation": "Una herramienta compartida no basta para vincular la actividad con un grupo concreto."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-077",
+      "topic": "Attribution",
+      "question": "Choose the precise phrase: “We assess with low ___ that the campaigns are related.”",
+      "options": [
+        "confidence",
+        "confidentiality",
+        "trust level sure",
+        "certainty belief"
+      ],
+      "correct": 0,
+      "explanation": "Los niveles de “confidence” comunican cuánta solidez tiene una valoración analítica.",
+      "translation": "Evaluamos con baja confianza que las campañas estén relacionadas."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-078",
+      "topic": "Attribution",
+      "question": "Complete the sentence: “The actor’s identity is outside the ___ of this investigation.”",
+      "options": [
+        "reach to",
+        "scope",
+        "scoping",
+        "limits in"
+      ],
+      "correct": 1,
+      "explanation": "“Outside the scope” indica que una cuestión no forma parte del objetivo acordado.",
+      "translation": "La identidad del actor queda fuera del alcance de esta investigación."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-079",
+      "topic": "Attribution",
+      "question": "Choose the natural explanation: “The technique is widely used and therefore has little attribution ___.”",
+      "options": [
+        "valor",
+        "usefulness to",
+        "value",
+        "worth of actor"
+      ],
+      "correct": 2,
+      "explanation": "“Attribution value” describe cuánto ayuda un indicador a identificar al actor.",
+      "translation": "La técnica se utiliza ampliamente y, por tanto, tiene poco valor para la atribución."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-080",
+      "topic": "Attribution",
+      "question": "Complete the sentence: “We have not found any actor-specific ___.”",
+      "options": [
+        "indications actor",
+        "indicator specifics",
+        "marks of attribution",
+        "indicators"
+      ],
+      "correct": 3,
+      "explanation": "“Actor-specific indicators” son señales distintivas asociables a un actor.",
+      "translation": "No hemos encontrado indicadores específicos de un actor."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-081",
+      "topic": "False-positive analysis",
+      "question": "Choose the natural wording: “The alert fired because the command line ___ a high-risk pattern.”",
+      "options": [
+        "matched",
+        "coincided to",
+        "made match with",
+        "was according"
+      ],
+      "correct": 0,
+      "explanation": "“Match a pattern” no requiere preposición.",
+      "translation": "La alerta se activó porque la línea de comandos coincidía con un patrón de alto riesgo."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-082",
+      "topic": "False-positive analysis",
+      "question": "Complete the sentence: “Context from the change ticket showed that the activity was ___.”",
+      "options": [
+        "planified",
+        "planned",
+        "under planification",
+        "planning"
+      ],
+      "correct": 1,
+      "explanation": "“Planned activity” indica que la acción estaba prevista y aprobada.",
+      "translation": "El contexto del ticket de cambio mostró que la actividad estaba planificada."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-083",
+      "topic": "False-positive analysis",
+      "question": "Choose the precise explanation: “The detection was technically correct, but the behavior was ___.”",
+      "options": [
+        "benignant",
+        "not malign",
+        "benign",
+        "of good nature"
+      ],
+      "correct": 2,
+      "explanation": "“Benign” es el término técnico para actividad no maliciosa.",
+      "translation": "La detección era técnicamente correcta, pero el comportamiento era benigno."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-084",
+      "topic": "False-positive analysis",
+      "question": "Complete the sentence: “We verified the binary’s hash ___ the approved software inventory.”",
+      "options": [
+        "on",
+        "versus to",
+        "by",
+        "against"
+      ],
+      "correct": 3,
+      "explanation": "“Verify against” indica la referencia utilizada para comprobar el hash.",
+      "translation": "Verificamos el hash del binario con el inventario de software aprobado."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-085",
+      "topic": "False-positive analysis",
+      "question": "Choose the natural phrase: “The alert lacks the context needed to distinguish admin activity ___ attacker behavior.”",
+      "options": [
+        "from",
+        "of",
+        "against",
+        "with"
+      ],
+      "correct": 0,
+      "explanation": "“Distinguish X from Y” es la estructura correcta.",
+      "translation": "La alerta carece del contexto necesario para distinguir la actividad administrativa del comportamiento de un atacante."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-086",
+      "topic": "False-positive analysis",
+      "question": "Complete the sentence: “We recommend tuning the rule rather than ___ it.”",
+      "options": [
+        "to disable",
+        "disabling",
+        "disable",
+        "disabled"
+      ],
+      "correct": 1,
+      "explanation": "Después de “rather than” con una forma paralela en “-ing”, se usa “disabling”.",
+      "translation": "Recomendamos ajustar la regla en lugar de deshabilitarla."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-087",
+      "topic": "Root cause",
+      "question": "Choose the clearest wording: “The root cause was an exposed service account with an overly broad ___.”",
+      "options": [
+        "permissions setting of",
+        "permit group",
+        "permission set",
+        "access wide"
+      ],
+      "correct": 2,
+      "explanation": "“Permission set” describe el conjunto de permisos asignados a la cuenta.",
+      "translation": "La causa raíz fue una cuenta de servicio expuesta con un conjunto de permisos excesivamente amplio."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-088",
+      "topic": "Root cause",
+      "question": "Complete the sentence: “The incident was enabled ___ a combination of weak controls.”",
+      "options": [
+        "from",
+        "through of",
+        "for",
+        "by"
+      ],
+      "correct": 3,
+      "explanation": "La pasiva usa “by” para introducir los factores que hicieron posible el incidente.",
+      "translation": "El incidente fue posible por una combinación de controles débiles."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-089",
+      "topic": "Root cause",
+      "question": "Choose the precise phrase: “The phishing email was the initial access ___, not the root cause.”",
+      "options": [
+        "vector",
+        "vehicle only",
+        "way in of",
+        "entrance method one"
+      ],
+      "correct": 0,
+      "explanation": "“Initial access vector” identifica el medio de entrada sin confundirlo con la causa subyacente.",
+      "translation": "El correo de phishing fue el vector de acceso inicial, no la causa raíz."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-090",
+      "topic": "Root cause",
+      "question": "Complete the sentence: “A missing patch contributed ___ the compromise.”",
+      "options": [
+        "in",
+        "to",
+        "for",
+        "with"
+      ],
+      "correct": 1,
+      "explanation": "La expresión correcta es “contribute to”.",
+      "translation": "La ausencia de un parche contribuyó al compromiso."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-091",
+      "topic": "Root cause",
+      "question": "Choose the natural explanation: “The control existed, but it was not consistently ___.”",
+      "options": [
+        "forced up",
+        "made obligatory",
+        "enforced",
+        "in enforcement"
+      ],
+      "correct": 2,
+      "explanation": "“Enforce a control” significa aplicarlo de manera efectiva.",
+      "translation": "El control existía, pero no se aplicaba de forma coherente."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-092",
+      "topic": "Root cause",
+      "question": "Complete the sentence: “We identified a process gap in how access reviews were ___.”",
+      "options": [
+        "made up",
+        "realized",
+        "operated on",
+        "performed"
+      ],
+      "correct": 3,
+      "explanation": "“Perform an access review” es la colocación profesional habitual.",
+      "translation": "Identificamos una carencia de proceso en la forma en que se realizaban las revisiones de acceso."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-093",
+      "topic": "Conclusions",
+      "question": "Choose the balanced conclusion: “On the ___ of the available evidence, the incident is contained.”",
+      "options": [
+        "basis",
+        "base",
+        "basic",
+        "support"
+      ],
+      "correct": 0,
+      "explanation": "La expresión fija es “on the basis of”.",
+      "translation": "Sobre la base de las pruebas disponibles, el incidente está contenido."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-094",
+      "topic": "Conclusions",
+      "question": "Complete the sentence: “We found no evidence to suggest that the activity extended ___ the affected account.”",
+      "options": [
+        "outside of from",
+        "beyond",
+        "farther than of",
+        "over"
+      ],
+      "correct": 1,
+      "explanation": "“Beyond the affected account” delimita hasta dónde no se observó propagación.",
+      "translation": "No encontramos pruebas que sugieran que la actividad se extendiera más allá de la cuenta afectada."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-095",
+      "topic": "Conclusions",
+      "question": "Choose the cautious wording: “This conclusion is subject ___ revision if new evidence emerges.”",
+      "options": [
+        "for",
+        "of",
+        "to",
+        "with"
+      ],
+      "correct": 2,
+      "explanation": "La expresión fija es “subject to revision”.",
+      "translation": "Esta conclusión puede revisarse si aparecen nuevas pruebas."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-096",
+      "topic": "Conclusions",
+      "question": "Complete the sentence: “The most likely explanation is credential theft, though we cannot determine the exact ___.”",
+      "options": [
+        "methodology used one",
+        "how",
+        "means how",
+        "method"
+      ],
+      "correct": 3,
+      "explanation": "“Exact method” identifica el mecanismo concreto todavía desconocido.",
+      "translation": "La explicación más probable es el robo de credenciales, aunque no podemos determinar el método exacto."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-097",
+      "topic": "Conclusions",
+      "question": "Choose the natural phrase: “Taken ___, the findings support closing the incident.”",
+      "options": [
+        "together",
+        "jointly all",
+        "as a whole of",
+        "in union"
+      ],
+      "correct": 0,
+      "explanation": "“Taken together” indica que la conclusión surge del conjunto de evidencias.",
+      "translation": "Considerados en conjunto, los hallazgos respaldan el cierre del incidente."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-098",
+      "topic": "Conclusions",
+      "question": "Complete the sentence: “We are confident that containment was effective, but less certain ___ the initial access path.”",
+      "options": [
+        "of to",
+        "about",
+        "on of",
+        "with"
+      ],
+      "correct": 1,
+      "explanation": "“Certain about” introduce el aspecto respecto del cual existe incertidumbre.",
+      "translation": "Confiamos en que la contención fue eficaz, pero tenemos menos certeza sobre la vía de acceso inicial."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-099",
+      "topic": "Explaining recommendations",
+      "question": "Choose the natural link: “We recommend MFA because it directly ___ the identified access risk.”",
+      "options": [
+        "attends",
+        "solves to",
+        "addresses",
+        "deals"
+      ],
+      "correct": 2,
+      "explanation": "“Address a risk” significa mitigarlo o tratarlo de forma específica.",
+      "translation": "Recomendamos MFA porque aborda directamente el riesgo de acceso identificado."
+    },
+    {
+      "id": "ne-35-explaining-investigations-natural-english-100",
+      "topic": "Explaining recommendations",
+      "question": "Complete the sentence: “This action would reduce the likelihood ___ session reuse.”",
+      "options": [
+        "for",
+        "about",
+        "that of",
+        "of"
+      ],
+      "correct": 3,
+      "explanation": "La expresión correcta es “likelihood of”.",
+      "translation": "Esta acción reduciría la probabilidad de reutilización de sesiones."
+    }
+  ],
+  "category": "natural"
+}

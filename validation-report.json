@@ -1,0 +1,125 @@
+{
+  "reportVersion": 2,
+  "generated": "2026-12-01",
+  "status": "PASS",
+  "publicationPerformed": false,
+  "existingBatteryFilesModified": false,
+  "schema": {
+    "topLevelRequired": [
+      "name",
+      "description",
+      "version",
+      "questions",
+      "category"
+    ],
+    "questionRequired": [
+      "id",
+      "topic",
+      "question",
+      "options",
+      "correct",
+      "explanation",
+      "translation"
+    ],
+    "category": "natural",
+    "version": 2,
+    "optionsPerQuestion": 4,
+    "correctIndex": "zero-based integer 0-3"
+  },
+  "files": [
+    {
+      "file": "batteries/natural-english/33_incident_response_updates.json",
+      "renumberedFrom": "14-incident-response-updates-natural-english.json",
+      "name": "33 · Incident response updates · Natural English",
+      "version": 2,
+      "category": "natural",
+      "questions": 100,
+      "idPrefix": "ne-33-",
+      "correctIndexDistribution": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "sha256": "52b1716912c59b1fcf86e0c96f31cdc4f0cc590d96cad8e7d9eaec2874334d9a",
+      "compatibleWithCurrentImporter": true
+    },
+    {
+      "file": "batteries/natural-english/34_meetings_and_customer_communication.json",
+      "renumberedFrom": "15-meetings-customer-communication-natural-english.json",
+      "name": "34 · Meetings and customer communication · Natural English",
+      "version": 2,
+      "category": "natural",
+      "questions": 100,
+      "idPrefix": "ne-34-",
+      "correctIndexDistribution": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "sha256": "825929ebb0a9c1ce4a10a4807f8d27263d0239d09526428f9c2c1730a30f4736",
+      "compatibleWithCurrentImporter": true
+    },
+    {
+      "file": "batteries/natural-english/35_explaining_investigations.json",
+      "renumberedFrom": "16-explaining-investigations-natural-english.json",
+      "name": "35 · Explaining investigations · Natural English",
+      "version": 2,
+      "category": "natural",
+      "questions": 100,
+      "idPrefix": "ne-35-",
+      "correctIndexDistribution": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "sha256": "a2bfdb157c4cba144b41ed1790bdcd7f28371d1b1b22799dfc09ff9e0dc798a5",
+      "compatibleWithCurrentImporter": true
+    }
+  ],
+  "packageTotals": {
+    "batteries": 3,
+    "questions": 300
+  },
+  "collectionAfterIntegration": {
+    "manifestBatteries": 35,
+    "manifestQuestions": 2110,
+    "normal": {
+      "batteries": 24,
+      "questions": 1010
+    },
+    "natural": {
+      "batteries": 11,
+      "questions": 1100
+    },
+    "gameIncludingBuiltin": {
+      "batteries": 36,
+      "questions": 2210
+    }
+  },
+  "checks": {
+    "jsonParsed": true,
+    "requiredTopLevelFieldsPresent": true,
+    "requiredQuestionFieldsPresent": true,
+    "questionCountsAre100": true,
+    "fourNonEmptyStringOptionsPerQuestion": true,
+    "correctIndicesInRange": true,
+    "correctIndicesEvenlyDistributed": true,
+    "allPreparedQuestionIdsUnique": true,
+    "idsRenumberedTo33To35": true,
+    "namesRenumberedTo33To35": true,
+    "fileNamesMatchCurrentSnakeCaseConvention": true,
+    "manifestEntriesAndTotalsConsistent": true,
+    "readmeTotalsConsistent": true,
+    "publicationValidationTotalsConsistent": true,
+    "currentImporterLimitsSatisfied": true
+  },
+  "notes": [
+    "The package is additive and contains only batteries 33, 34 and 35; no existing battery JSON is included or overwritten.",
+    "Compatibility was checked against the current index.html importer constraints: JSON object with questions array, 1-2000 questions per file, 2-6 non-empty options, and a valid zero-based correct index.",
+    "The publication preparation script was updated but not executed against an existing collection.",
+    "No publication, commit, push, or replacement of existing batteries was performed."
+  ]
+}
